@@ -44,15 +44,28 @@ jobs:
           fi
           grep BYPASS_PREMIUM_UNLOCK Secrets.release.xcconfig
 
-      - name: Resolve Swift packages
+      - name: Resolve Swift packages (retry, then fall back to older Xcode 26.x)
         working-directory: ios/LLMHub
         run: |
-          set -o pipefail
-          xcodebuild -resolvePackageDependencies \
-            -project LLMHub.xcodeproj -scheme LLMHub \
-            -clonedSourcePackagesDirPath "$RUNNER_TEMP/spm" \
-            -skipPackagePluginValidation -skipMacroValidation \
-            2>&1 | tee "$RUNNER_TEMP/resolve.log"
+          : > "$RUNNER_TEMP/resolve.log"
+          for XC in $(ls -d /Applications/Xcode_26.*.app | grep -v -i beta | sort -V -r); do
+            for try in 1 2; do
+              echo "=== $XC, attempt $try" | tee -a "$RUNNER_TEMP/resolve.log"
+              rm -rf "$RUNNER_TEMP/spm"
+              if DEVELOPER_DIR="$XC/Contents/Developer" xcodebuild -resolvePackageDependencies \
+                  -project LLMHub.xcodeproj -scheme LLMHub \
+                  -clonedSourcePackagesDirPath "$RUNNER_TEMP/spm" \
+                  -skipPackagePluginValidation -skipMacroValidation \
+                  >> "$RUNNER_TEMP/resolve.log" 2>&1; then
+                echo "Resolved with $XC"
+                sudo xcode-select -s "$XC/Contents/Developer"
+                echo "DEVELOPER_DIR=$XC/Contents/Developer" >> "$GITHUB_ENV"
+                exit 0
+              fi
+              grep -E "error:|Uncaught Exception" "$RUNNER_TEMP/resolve.log" | tail -3
+            done
+          done
+          exit 1
 
       - name: Build (unsigned archive)
         working-directory: ios/LLMHub
