@@ -401,6 +401,7 @@ private struct ApolloHingeDetector: UIViewRepresentable {
     func makeUIView(context: Context) -> UIView {
         let view = UIView()
         view.isUserInteractionEnabled = false
+        #if !LLMHUB_IOS26_SDK
         // The update's `hinge` is nil when the hierarchy provides no hinge updates.
         view.addInteraction(UIHingeInteraction { [weak view] _, update in
             let detected = update.hinge != nil
@@ -415,6 +416,7 @@ private struct ApolloHingeDetector: UIViewRepresentable {
                 view?.window?.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
             }
         })
+        #endif
         return view
     }
 
@@ -435,6 +437,7 @@ struct ApolloVerticalBarReader<Content: View>: View {
     }
 }
 
+#if !LLMHUB_IOS26_SDK
 @available(iOS 27.1, *)
 private struct ApolloVerticalBarEdgeReader<Content: View>: View {
     // nil where the system never places a vertical bar.
@@ -445,6 +448,16 @@ private struct ApolloVerticalBarEdgeReader<Content: View>: View {
         content(toolbarVerticalEdge != nil)
     }
 }
+#else
+@available(iOS 27.1, *)
+private struct ApolloVerticalBarEdgeReader<Content: View>: View {
+    let content: (Bool) -> Content
+
+    var body: some View {
+        content(false)
+    }
+}
+#endif
 
 extension View {
     /// Keeps `hasVerticalBar` in sync with whether the system shows its vertical bar
@@ -459,6 +472,7 @@ extension View {
     }
 }
 
+#if !LLMHUB_IOS26_SDK
 @available(iOS 27.1, *)
 private struct ApolloVerticalBarBinding: ViewModifier {
     @Environment(\.toolbarVerticalEdge) private var toolbarVerticalEdge
@@ -470,6 +484,16 @@ private struct ApolloVerticalBarBinding: ViewModifier {
         }
     }
 }
+#else
+@available(iOS 27.1, *)
+private struct ApolloVerticalBarBinding: ViewModifier {
+    @Binding var hasVerticalBar: Bool
+
+    func body(content: Content) -> some View {
+        content
+    }
+}
+#endif
 
 /// Two side-by-side panels whose gap is centered on the window's midpoint, so the
 /// divider lands on the iPhone Duo hinge even when the system's vertical bar insets

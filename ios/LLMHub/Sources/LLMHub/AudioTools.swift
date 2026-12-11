@@ -643,11 +643,15 @@ private final class MusicBackgroundSession {
         // Live playback cannot wait in a system queue for a future launch.
         request.strategy = .fail
         request.requiredResources = .gpu
+        #if !LLMHUB_IOS26_SDK
         if #available(iOS 27.0, *) {
             try await BGTaskScheduler.shared.submitTaskRequest(request)
         } else {
             try BGTaskScheduler.shared.submit(request)
         }
+        #else
+        try BGTaskScheduler.shared.submit(request)
+        #endif
     }
 
     func update(seconds: Double, duration: Double?, title: String, subtitle: String) {
