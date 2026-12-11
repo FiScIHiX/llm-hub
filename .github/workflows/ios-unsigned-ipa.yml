@@ -24,14 +24,22 @@ jobs:
           fetch-depth: 1
           lfs: false
 
-      - name: Select newest Xcode 26
+      - name: Select newest Xcode
         run: |
-          XC=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
-          ls -d /Applications/Xcode*.app
+          ls -d /Applications/Xcode*.app | tee "$RUNNER_TEMP/xcodes.txt"
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
           echo "Using $XC"
           sudo xcode-select -s "$XC/Contents/Developer"
           xcodebuild -version
           swift --version
+
+      - name: Check for an iOS 27 SDK (the app uses iOS 27.1 APIs)
+        run: |
+          xcodebuild -showsdks | tee -a "$RUNNER_TEMP/xcodes.txt"
+          for XC in $(ls -d /Applications/Xcode*.app); do
+            echo "$XC: $(DEVELOPER_DIR=$XC/Contents/Developer xcodebuild -showsdks 2>/dev/null | grep -o 'iphoneos[0-9.]*' | tr '\n' ' ')" | tee -a "$RUNNER_TEMP/xcodes.txt"
+          done
+          xcodebuild -showsdks | grep -qE 'iphoneos(2[7-9]|[3-9][0-9])' || { echo "::error::No iOS 27 SDK on this runner"; exit 1; }
 
       - name: Create local xcconfig files from templates
         working-directory: ios/LLMHub
@@ -44,12 +52,12 @@ jobs:
           fi
           grep BYPASS_PREMIUM_UNLOCK Secrets.release.xcconfig
 
-      - name: Resolve Swift packages (retry, then fall back to older Xcode 26.x)
+      - name: Resolve Swift packages (newest Xcode first, retry on Xcode crash)
         working-directory: ios/LLMHub
         run: |
           : > "$RUNNER_TEMP/resolve.log"
-          for XC in $(ls -d /Applications/Xcode_26.*.app | grep -v -i beta | sort -V -r); do
-            for try in 1 2; do
+          for XC in $(ls -d /Applications/Xcode_2[7-9]*.app /Applications/Xcode_26.*.app 2>/dev/null | sort -V -r); do
+            for try in 1 2 3; do
               echo "=== $XC, attempt $try" | tee -a "$RUNNER_TEMP/resolve.log"
               rm -rf "$RUNNER_TEMP/spm"
               if DEVELOPER_DIR="$XC/Contents/Developer" xcodebuild -resolvePackageDependencies \
@@ -117,7 +125,7 @@ jobs:
           for f in resolve.log build.log; do
             [ -f "$RUNNER_TEMP/$f" ] && tail -c 900000 "$RUNNER_TEMP/$f" > "$f"
           done
-          xcodebuild -version > xcode.txt 2>&1 || true
+          { xcodebuild -version; cat "$RUNNER_TEMP/xcodes.txt"; xcodebuild -showsdks; } > xcode.txt 2>&1 || true
           ls ~/Library/Logs/DiagnosticReports > crashes.txt 2>&1 || true
           echo "run ${{ github.run_id }}" > run.txt
           git add -A
