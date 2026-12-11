@@ -11,6 +11,9 @@ on:
     branches: [main]
     paths: ["ios/**", ".github/workflows/ios-unsigned-ipa.yml"]
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: macos-26
@@ -24,6 +27,7 @@ jobs:
       - name: Select newest Xcode 26
         run: |
           XC=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          ls -d /Applications/Xcode*.app
           echo "Using $XC"
           sudo xcode-select -s "$XC/Contents/Developer"
           xcodebuild -version
@@ -43,10 +47,12 @@ jobs:
       - name: Resolve Swift packages
         working-directory: ios/LLMHub
         run: |
+          set -o pipefail
           xcodebuild -resolvePackageDependencies \
             -project LLMHub.xcodeproj -scheme LLMHub \
             -clonedSourcePackagesDirPath "$RUNNER_TEMP/spm" \
-            -skipPackagePluginValidation -skipMacroValidation
+            -skipPackagePluginValidation -skipMacroValidation \
+            2>&1 | tee "$RUNNER_TEMP/resolve.log"
 
       - name: Build (unsigned archive)
         working-directory: ios/LLMHub
@@ -65,7 +71,7 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
-            | tee "$RUNNER_TEMP/build.log" | grep -E "error:|warning: .*fatal|\*\* ARCHIVE" || true
+            2>&1 | tee "$RUNNER_TEMP/build.log" | grep -E "error:|warning: .*fatal|\*\* ARCHIVE" || true
           test -d "$RUNNER_TEMP/LLMHub.xcarchive/Products/Applications/LLMHub.app" \
             || { tail -200 "$RUNNER_TEMP/build.log"; exit 1; }
 
@@ -89,3 +95,18 @@ jobs:
           name: build-log
           path: ${{ runner.temp }}/build.log
           if-no-files-found: ignore
+
+      - name: Publish logs to the ci-logs branch on failure
+        if: failure()
+        run: |
+          mkdir -p "$RUNNER_TEMP/logs" && cd "$RUNNER_TEMP/logs"
+          git init -q -b ci-logs
+          for f in resolve.log build.log; do
+            [ -f "$RUNNER_TEMP/$f" ] && tail -c 900000 "$RUNNER_TEMP/$f" > "$f"
+          done
+          xcodebuild -version > xcode.txt 2>&1 || true
+          ls ~/Library/Logs/DiagnosticReports > crashes.txt 2>&1 || true
+          echo "run ${{ github.run_id }}" > run.txt
+          git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Logs of run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-logs
