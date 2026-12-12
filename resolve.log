@@ -1,0 +1,338 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  5  118M    5 7141k    0     0  12.4M      0  0:00:09 --:--:--  0:00:09 12.4M 40  118M   40 48.5M    0     0  31.1M      0  0:00:03  0:00:01  0:00:02 31.1M 85  118M   85  101M    0     0  39.6M      0  0:00:02  0:00:02 --:--:-- 39.6M100  118M  100  118M    0     0  41.2M      0  0:00:02  0:00:02 --:--:-- 41.2M
+/var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/tmp.hsIjaMGg9t/ort.nupkg: OK
+ONNX Runtime 1.24.1 ready
+=== resolve packages
+=== /Applications/Xcode_27.2.0.app, attempt 1
+Command line invocation:
+    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild -resolvePackageDependencies -project LLMHub.xcodeproj -scheme LLMHub -clonedSourcePackagesDirPath /Users/runner/work/_temp/spm -skipPackagePluginValidation -skipMacroValidation
+
+Resolve Package Graph
+2026-12-12 21:45:01.314 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Ultra 4 (49mm) (E67E53BC-9A06-4643-BD70-6A1ECAE16789) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm: SimDeviceType : Apple Watch Ultra 4 (49mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7800>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.314 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (40mm) (29AF471F-64DF-4513-81E4-00ACC8570EF2) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm: SimDeviceType : Apple Watch SE 3 (40mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7c00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.314 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (42mm) (9D4D8D16-33D1-45E3-865D-C38C4FA63B8D) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm: SimDeviceType : Apple Watch Series 12 (42mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7600>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.314 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (44mm) (A0B9FB34-5993-450B-B226-8AD37DD5D584) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm: SimDeviceType : Apple Watch SE 3 (44mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7a00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.314 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (46mm) (EC430E7F-98D4-4E9E-83E9-967EBD463A35) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm: SimDeviceType : Apple Watch Series 12 (46mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7400>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.318 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (40mm) (29AF471F-64DF-4513-81E4-00ACC8570EF2) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm: SimDeviceType : Apple Watch SE 3 (40mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7c00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.318 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (40mm) (29AF471F-64DF-4513-81E4-00ACC8570EF2) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm: SimDeviceType : Apple Watch SE 3 (40mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7c00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.318 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (44mm) (A0B9FB34-5993-450B-B226-8AD37DD5D584) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm: SimDeviceType : Apple Watch SE 3 (44mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7a00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.318 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (44mm) (A0B9FB34-5993-450B-B226-8AD37DD5D584) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm: SimDeviceType : Apple Watch SE 3 (44mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7a00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.318 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (42mm) (9D4D8D16-33D1-45E3-865D-C38C4FA63B8D) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm: SimDeviceType : Apple Watch Series 12 (42mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7600>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.318 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (42mm) (9D4D8D16-33D1-45E3-865D-C38C4FA63B8D) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm: SimDeviceType : Apple Watch Series 12 (42mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7600>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.319 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (46mm) (EC430E7F-98D4-4E9E-83E9-967EBD463A35) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm: SimDeviceType : Apple Watch Series 12 (46mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7400>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.319 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (46mm) (EC430E7F-98D4-4E9E-83E9-967EBD463A35) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm: SimDeviceType : Apple Watch Series 12 (46mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7400>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.319 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Ultra 4 (49mm) (E67E53BC-9A06-4643-BD70-6A1ECAE16789) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm: SimDeviceType : Apple Watch Ultra 4 (49mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7800>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.319 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Ultra 4 (49mm) (E67E53BC-9A06-4643-BD70-6A1ECAE16789) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm: SimDeviceType : Apple Watch Ultra 4 (49mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7800>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.343 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (40mm) (29AF471F-64DF-4513-81E4-00ACC8570EF2) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm: SimDeviceType : Apple Watch SE 3 (40mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7c00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.344 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (40mm) (29AF471F-64DF-4513-81E4-00ACC8570EF2) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm: SimDeviceType : Apple Watch SE 3 (40mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7c00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.344 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (44mm) (A0B9FB34-5993-450B-B226-8AD37DD5D584) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm: SimDeviceType : Apple Watch SE 3 (44mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7a00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.345 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch SE 3 (44mm) (A0B9FB34-5993-450B-B226-8AD37DD5D584) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm: SimDeviceType : Apple Watch SE 3 (44mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7a00>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.345 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (42mm) (9D4D8D16-33D1-45E3-865D-C38C4FA63B8D) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm: SimDeviceType : Apple Watch Series 12 (42mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7600>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.345 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (42mm) (9D4D8D16-33D1-45E3-865D-C38C4FA63B8D) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm: SimDeviceType : Apple Watch Series 12 (42mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-42mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7600>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.346 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (46mm) (EC430E7F-98D4-4E9E-83E9-967EBD463A35) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm: SimDeviceType : Apple Watch Series 12 (46mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7400>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.346 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Series 12 (46mm) (EC430E7F-98D4-4E9E-83E9-967EBD463A35) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm: SimDeviceType : Apple Watch Series 12 (46mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-12-46mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7400>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.347 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Ultra 4 (49mm) (E67E53BC-9A06-4643-BD70-6A1ECAE16789) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm: SimDeviceType : Apple Watch Ultra 4 (49mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7800>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-12 21:45:01.347 xcodebuild[2379:10787] [MT] DVTAssertions: Warning in DVTiOSFrameworks/IDEiOSSupportCore/DVTiPhoneSimulator.m:661
+Details:  SimDevice native architecture is nil. Device: SimDevice : Apple Watch Ultra 4 (49mm) (E67E53BC-9A06-4643-BD70-6A1ECAE16789) : state={ Shutdown } deviceType={ com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm: SimDeviceType : Apple Watch Ultra 4 (49mm) (com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-4-49mm) } runtime={ com.apple.CoreSimulator.SimRuntime.watchOS-27-0: (null) }, supportedArches: (
+)
+Object:   <DVTiPhoneSimulator: 0x7af42c7800>
+Method:   -nativeArchitecture
+Thread:   <_NSMainThread: 0x104d54d60>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+
+Fetching from https://github.com/liuliu/swift-sentencepiece
+
+Fetching from https://github.com/liuliu/ccv.git
+
+Fetching from https://github.com/liuliu/swift-fickling.git
+
+Fetching from https://github.com/weiyanlin117/swift-fpzip-support.git
+
+Fetching from https://github.com/apple/swift-system.git
+
+Fetching from https://github.com/weiyanlin117/swift-package-support-sentencepiece
+
+Fetching from https://github.com/apple/swift-algorithms.git
+
+Fetching from https://github.com/apple/swift-asn1.git
+
+Fetching from https://github.com/apple/swift-async-algorithms.git
+
+Fetching from https://github.com/google/flatbuffers.git
+
+Fetching from https://github.com/apple/swift-protobuf.git
+
+Fetching from https://github.com/apple/swift-http-structured-headers.git
+
+Fetching from https://github.com/apple/swift-numerics.git
+
+Fetching from https://github.com/apple/swift-nio-http2.git
+
+Fetching from https://github.com/apple/swift-nio-transport-services.git
+
+Fetching from https://github.com/weichsel/ZIPFoundation
+
+Fetching from https://github.com/apple/swift-certificates.git
+
+Fetching from https://github.com/grpc/grpc-swift.git
+
+Fetching from https://github.com/swift-server/swift-service-lifecycle.git
+
+Fetching from https://github.com/apple/swift-nio.git
+
+Fetching from https://github.com/apple/swift-http-types.git
+
+Fetching from https://github.com/apple/swift-argument-parser.git
+
+Fetching from https://github.com/apple/swift-crypto.git
+
+Fetching from https://github.com/apple/swift-log.git
+
+Fetching from https://github.com/apple/swift-nio-extras.git
+
+Fetching from https://github.com/apple/swift-atomics.git
+
+Fetching from https://github.com/apple/swift-nio-ssl.git
+
+Fetching from https://github.com/apple/swift-collections.git
+
+Creating working copy of package ‘swift-log’
+
+Checking out 1.13.2 of package ‘swift-log’
+
+Creating working copy of package ‘swift-asn1’
+
+Checking out 1.7.0 of package ‘swift-asn1’
+
+Creating working copy of package ‘swift-algorithms’
+
+Checking out 1.2.1 of package ‘swift-algorithms’
+
+Creating working copy of package ‘swift-fpzip-support’
+
+Checking out 0ec6d4668c9c83bc3da0f8b2d6dfc46da0b98609 of package ‘swift-fpzip-support’
+
+Creating working copy of package ‘swift-crypto’
+
+Checking out 5.2.0 of package ‘swift-crypto’
+
+Creating working copy of package ‘swift-atomics’
+
+Checking out 1.3.0 of package ‘swift-atomics’
+
+Creating working copy of package ‘ZIPFoundation’
+
+Checking out 0.9.20 of package ‘ZIPFoundation’
+
+Creating working copy of package ‘ccv’
+
+Checking out 6a611be1aab6470ae279115ae4eaf7e01bc87135 of package ‘ccv’
+
+Creating working copy of package ‘swift-protobuf’
+
+Checking out 1.42.1 of package ‘swift-protobuf’
+
+Creating working copy of package ‘swift-fickling’
+
+Checking out 5c982bf479c4cdf8c7f72002cd79ec88b553ab34 of package ‘swift-fickling’
+
+Creating working copy of package ‘flatbuffers’
+
+Checking out 25.12.19 of package ‘flatbuffers’
+
+Creating working copy of package ‘swift-collections’
+
+Checking out 1.4.1 of package ‘swift-collections’
+
+Creating working copy of package ‘swift-package-support-sentencepiece’
+
+Checking out a39a5be0b3e3ad9bcb19b085af7dd891c00aa3d2 of package ‘swift-package-support-sentencepiece’
+
+Creating working copy of package ‘swift-numerics’
+
+Checking out 1.1.1 of package ‘swift-numerics’
+
+Creating working copy of package ‘swift-sentencepiece’
+
+Checking out 8d17bf2e017c97563e8805545d676be9739b6c0e of package ‘swift-sentencepiece’
+
+Creating working copy of package ‘swift-system’
+
+Checking out fbd61a676d79cbde05cd4fda3cc46e94d6b8f0eb of package ‘swift-system’
+
+Invalid Exclude '/Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/mlx-swift/Source/Cmlx/mlx/build': File not found.Invalid Exclude '/Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/mlx-swift/Source/Cmlx/mlx/CODE_OF_CONDUCT.md': File not found.
+Resolved source packages:
+  swift-crypto: https://github.com/apple/swift-crypto.git @ 5.2.0
+  swift-log: https://github.com/apple/swift-log.git @ 1.13.2
+  media-generation-kit: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/media-generation-kit @ local
+  llama-b12973: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/llama-b12973 @ local
+  swift-numerics: https://github.com/apple/swift-numerics.git @ 1.1.1
+  whisper.spm: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/whisper.spm @ local
+  MagentaRuntime: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/magenta-runtime @ local
+  swift-sentencepiece: https://github.com/liuliu/swift-sentencepiece @ 8d17bf2
+  swift-atomics: https://github.com/apple/swift-atomics.git @ 1.3.0
+  swift-asn1: https://github.com/apple/swift-asn1.git @ 1.7.0
+  ZIPFoundation: https://github.com/weichsel/ZIPFoundation @ 0.9.20
+  DrawThings: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/draw-things-community @ local
+  dflat: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/dflat @ local
+  sentencepiece: https://github.com/weiyanlin117/swift-package-support-sentencepiece @ a39a5be
+  LiteRTLM: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/LiteRT-LM @ local
+  s4nnc: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/s4nnc @ local
+  ccv: https://github.com/liuliu/ccv.git @ 6a611be
+  SwiftProtobuf: https://github.com/apple/swift-protobuf.git @ 1.42.1
+  FlatBuffers: https://github.com/google/flatbuffers.git @ 25.12.19
+  swift-system: https://github.com/apple/swift-system.git @ fbd61a6
+  mlx-swift: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/mlx-swift @ local
+  swift-fickling: https://github.com/liuliu/swift-fickling.git @ 5c982bf
+  whisper-wrapper: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/whisper-wrapper @ local
+  fpzip: https://github.com/weiyanlin117/swift-fpzip-support.git @ 0ec6d46
+  swift-collections: https://github.com/apple/swift-collections.git @ 1.4.1
+  swift-algorithms: https://github.com/apple/swift-algorithms.git @ 1.2.1
+  pocket-tts: /Users/runner/work/llm-hub/llm-hub/ios/LLMHub/LocalPackages/pocket-tts @ local
+
+resolved source packages: swift-crypto, swift-log, media-generation-kit, llama-b12973, swift-numerics, whisper.spm, MagentaRuntime, swift-sentencepiece, swift-atomics, swift-asn1, ZIPFoundation, DrawThings, dflat, sentencepiece, LiteRTLM, s4nnc, ccv, SwiftProtobuf, FlatBuffers, swift-system, mlx-swift, swift-fickling, whisper-wrapper, fpzip, swift-collections, swift-algorithms, pocket-tts
