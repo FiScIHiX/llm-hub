@@ -2,7 +2,7 @@
 import PackageDescription
 
 // PocketTTS.cpp (English speech and local voice cloning) for the LLM Hub iOS app.
-// onnxruntime.xcframework and ort/*.h come from the official onnxruntime-c 1.24.1 pod archive:
+// onnxruntime.xcframework and ort/*.h come from the official ONNX Runtime 1.24.1 iOS build (NuGet):
 // run ./fetch-onnxruntime.sh once before building (the CI workflow does this).
 let package = Package(
     name: "pocket-tts",

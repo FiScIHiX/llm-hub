@@ -7,6 +7,6 @@ English speech and fully local voice cloning for the LLM Hub iOS app, using
 tokenizer calls SentencePiece through the C API of the app's existing `swift-sentencepiece` package, so the app
 links one SentencePiece copy. dr_libs are the same vendored decoders (MIT-0).
 
-ONNX Runtime 1.24.1 is the official `onnxruntime-c` pod archive. It is not committed: run
+ONNX Runtime 1.24.1 is the official iOS xcframework from the `Microsoft.ML.OnnxRuntime` NuGet package (checked by SHA-256). It is not committed: run
 `./fetch-onnxruntime.sh` once before opening the project. Models (KevinAHM/pocket-tts-onnx, CC-BY-4.0) are
 downloaded in the app.
