@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Espanhol (América Latina)";
 "premium_benefits_title" = "Vantagens Premium";
 "premium_benefits_subtitle" = "Tudo o que o seu Premium desbloqueia";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Clonagem de voz (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Clone a sua própria voz neste dispositivo (inglês)";
+"pocket_tts_active_voice" = "Voz clonada: %@";
+"pocket_tts_intro" = "O Pocket TTS lê textos em inglês com uma voz clonada a partir de 3 a 30 segundos de fala. Tudo é executado neste iPhone e nenhum áudio é enviado. Os restantes idiomas mantêm a voz do iOS.";
+"pocket_tts_model_section" = "Modelo";
+"pocket_tts_model_name" = "Pocket TTS (inglês, ONNX)";
+"pocket_tts_download" = "Transferir (%@)";
+"pocket_tts_downloading" = "A transferir %d%%";
+"pocket_tts_model_ready" = "Instalado";
+"pocket_tts_delete_model" = "Eliminar modelo";
+"pocket_tts_download_failed" = "A transferência falhou. Verifique a ligação e tente novamente.";
+"pocket_tts_model_missing" = "Transfira primeiro o modelo Pocket TTS.";
+"pocket_tts_voices_section" = "Vozes";
+"pocket_tts_system_voice" = "Voz do sistema iOS";
+"pocket_tts_no_voices" = "Ainda não há vozes clonadas.";
+"pocket_tts_record" = "Gravar voz";
+"pocket_tts_import" = "Importar ficheiro de áudio";
+"pocket_tts_recording_hint" = "Leia em voz alta qualquer texto em inglês, com clareza e num local silencioso. Grave pelo menos 3 segundos; a gravação termina após 30 segundos.";
+"pocket_tts_stop_and_clone" = "Parar e clonar";
+"pocket_tts_cloning" = "A clonar a voz…";
+"pocket_tts_preview" = "Ouvir amostra";
+"pocket_tts_rename" = "Mudar o nome";
+"pocket_tts_voice_name" = "Nome da voz";
+"pocket_tts_voice_default_name" = "A minha voz %d";
+"pocket_tts_error_short" = "A gravação é demasiado curta. Use pelo menos 3 segundos de fala.";
+"pocket_tts_error_silent" = "Não foi encontrada fala na gravação.";
+"pocket_tts_error_unreadable" = "Não é possível ler este ficheiro de áudio.";
+"pocket_tts_mic_denied" = "Permita o acesso ao microfone nas Definições do iOS para gravar a sua voz.";

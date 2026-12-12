@@ -267,6 +267,9 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
     private var streamingBuffer = ""
     private static let sentenceDelimiters: Set<Character> = [".", "!", "?", "。", "！", "？"]
     private var activeUtterancesCount = 0
+    /// Cloned-voice speech (Pocket TTS). `pocketToken` changes on stop so late callbacks are ignored.
+    private let pocketPlayer = PocketSpeechPlayer()
+    private var pocketToken = 0
 
     private override init() {
         super.init()
@@ -284,6 +287,13 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
 
         currentKey = key
         isSpeaking = true
+
+        if let voice = PocketTtsStore.shared.voiceForSpeech(cleaned) {
+            activeUtterancesCount = 0
+            activatePlaybackSession()
+            enqueuePocket(cleaned, voice: voice)
+            return
+        }
         activeUtterancesCount = 1
 
         let fallback = fallbackLanguage
@@ -331,6 +341,10 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
             guard !sentence.isEmpty else { continue }
             let cleaned = sanitize(sentence)
             guard !cleaned.isEmpty else { continue }
+            if let voice = PocketTtsStore.shared.voiceForSpeech(cleaned) {
+                enqueuePocket(cleaned, voice: voice)
+                continue
+            }
             let utterance = AVSpeechUtterance(string: cleaned)
             utterance.voice = bestVoice(for: cleaned, fallbackLanguage: fallbackLanguage)
             utterance.rate = AVSpeechUtteranceDefaultSpeechRate
@@ -348,6 +362,10 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
         guard !remaining.isEmpty else { return }
         let cleaned = sanitize(remaining)
         guard !cleaned.isEmpty else { return }
+        if let voice = PocketTtsStore.shared.voiceForSpeech(cleaned) {
+            enqueuePocket(cleaned, voice: voice)
+            return
+        }
         let utterance = AVSpeechUtterance(string: cleaned)
         utterance.voice = bestVoice(for: cleaned, fallbackLanguage: fallbackLanguage)
         utterance.rate = AVSpeechUtteranceDefaultSpeechRate
@@ -376,7 +394,32 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
         stop()
     }
 
+    private func activatePlaybackSession() {
+        guard !keepsRecordingSession else { return }
+        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio, options: .duckOthers)
+        try? AVAudioSession.sharedInstance().setActive(true)
+    }
+
+    /// Speaks one sentence in the selected cloned voice; counts as one utterance like AVSpeech.
+    private func enqueuePocket(_ text: String, voice: PocketVoice) {
+        activeUtterancesCount += 1
+        let token = pocketToken
+        pocketPlayer.enqueue(text, voicePath: voice.audioURL.path) { [weak self] in
+            Task { @MainActor in
+                guard let self, self.pocketToken == token else { return }
+                self.activeUtterancesCount -= 1
+                if self.activeUtterancesCount <= 0 {
+                    self.isSpeaking = false
+                    self.currentKey = nil
+                    self.activeUtterancesCount = 0
+                }
+            }
+        }
+    }
+
     func stop() {
+        pocketToken += 1
+        pocketPlayer.stop()
         streamingBuffer = ""
         if synthesizer.isSpeaking || synthesizer.isPaused {
             synthesizer.stopSpeaking(at: .immediate)

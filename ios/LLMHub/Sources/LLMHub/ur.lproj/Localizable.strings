@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "ہسپانوی (لاطینی امریکہ)";
 "premium_benefits_title" = "Premium کے فوائد";
 "premium_benefits_subtitle" = "وہ سب کچھ جو آپ کا Premium کھولتا ہے";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "آواز کی کلوننگ (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "اس ڈیوائس پر اپنی آواز کلون کریں (انگریزی)";
+"pocket_tts_active_voice" = "کلون شدہ آواز: %@";
+"pocket_tts_intro" = "Pocket TTS انگریزی متن کو 3 سے 30 سیکنڈ کی گفتگو سے کلون کی گئی آواز میں پڑھتا ہے۔ سب کچھ اسی iPhone پر چلتا ہے اور کوئی آڈیو اپ لوڈ نہیں ہوتی۔ دوسری زبانوں کے لیے iOS کی آواز ہی رہتی ہے۔";
+"pocket_tts_model_section" = "ماڈل";
+"pocket_tts_model_name" = "Pocket TTS (انگریزی، ONNX)";
+"pocket_tts_download" = "ڈاؤن لوڈ کریں (%@)";
+"pocket_tts_downloading" = "ڈاؤن لوڈ ہو رہا ہے %d%%";
+"pocket_tts_model_ready" = "انسٹال ہے";
+"pocket_tts_delete_model" = "ماڈل حذف کریں";
+"pocket_tts_download_failed" = "ڈاؤن لوڈ ناکام ہو گیا۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔";
+"pocket_tts_model_missing" = "پہلے Pocket TTS ماڈل ڈاؤن لوڈ کریں۔";
+"pocket_tts_voices_section" = "آوازیں";
+"pocket_tts_system_voice" = "iOS سسٹم آواز";
+"pocket_tts_no_voices" = "ابھی کوئی کلون شدہ آواز نہیں ہے۔";
+"pocket_tts_record" = "آواز ریکارڈ کریں";
+"pocket_tts_import" = "آڈیو فائل امپورٹ کریں";
+"pocket_tts_recording_hint" = "کوئی بھی انگریزی متن صاف اور پرسکون جگہ پر بلند آواز سے پڑھیں۔ کم از کم 3 سیکنڈ ریکارڈ کریں؛ 30 سیکنڈ کے بعد ریکارڈنگ رک جاتی ہے۔";
+"pocket_tts_stop_and_clone" = "روکیں اور کلون کریں";
+"pocket_tts_cloning" = "آواز کلون ہو رہی ہے…";
+"pocket_tts_preview" = "نمونہ چلائیں";
+"pocket_tts_rename" = "نام بدلیں";
+"pocket_tts_voice_name" = "آواز کا نام";
+"pocket_tts_voice_default_name" = "میری آواز %d";
+"pocket_tts_error_short" = "ریکارڈنگ بہت چھوٹی ہے۔ کم از کم 3 سیکنڈ کی گفتگو استعمال کریں۔";
+"pocket_tts_error_silent" = "ریکارڈنگ میں کوئی گفتگو نہیں ملی۔";
+"pocket_tts_error_unreadable" = "یہ آڈیو فائل پڑھی نہیں جا سکتی۔";
+"pocket_tts_mic_denied" = "اپنی آواز ریکارڈ کرنے کے لیے iOS سیٹنگز میں مائیکروفون کی اجازت دیں۔";

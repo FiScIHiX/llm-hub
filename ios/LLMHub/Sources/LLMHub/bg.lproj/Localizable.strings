@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Испански (Латинска Америка)";
 "premium_benefits_title" = "Предимства на Premium";
 "premium_benefits_subtitle" = "Всичко, което Premium отключва";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Клониране на глас (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Клонирайте собствения си глас на това устройство (английски)";
+"pocket_tts_active_voice" = "Клониран глас: %@";
+"pocket_tts_intro" = "Pocket TTS чете английски текст с глас, клониран от 3 до 30 секунди реч. Всичко работи на този iPhone и не се качва никакво аудио. Другите езици продължават да използват гласа на iOS.";
+"pocket_tts_model_section" = "Модел";
+"pocket_tts_model_name" = "Pocket TTS (английски, ONNX)";
+"pocket_tts_download" = "Изтегляне (%@)";
+"pocket_tts_downloading" = "Изтегляне %d%%";
+"pocket_tts_model_ready" = "Инсталиран";
+"pocket_tts_delete_model" = "Изтриване на модела";
+"pocket_tts_download_failed" = "Изтеглянето не бе успешно. Проверете връзката си и опитайте отново.";
+"pocket_tts_model_missing" = "Първо изтеглете модела Pocket TTS.";
+"pocket_tts_voices_section" = "Гласове";
+"pocket_tts_system_voice" = "Системен глас на iOS";
+"pocket_tts_no_voices" = "Все още няма клонирани гласове.";
+"pocket_tts_record" = "Запис на глас";
+"pocket_tts_import" = "Импортиране на аудиофайл";
+"pocket_tts_recording_hint" = "Прочетете на глас произволен английски текст, ясно и на тихо място. Запишете поне 3 секунди; записът спира след 30 секунди.";
+"pocket_tts_stop_and_clone" = "Спиране и клониране";
+"pocket_tts_cloning" = "Гласът се клонира…";
+"pocket_tts_preview" = "Пускане на мостра";
+"pocket_tts_rename" = "Преименуване";
+"pocket_tts_voice_name" = "Име на гласа";
+"pocket_tts_voice_default_name" = "Моят глас %d";
+"pocket_tts_error_short" = "Записът е твърде кратък. Използвайте поне 3 секунди реч.";
+"pocket_tts_error_silent" = "В записа не е открита реч.";
+"pocket_tts_error_unreadable" = "Този аудиофайл не може да бъде прочетен.";
+"pocket_tts_mic_denied" = "Разрешете достъп до микрофона в Настройки на iOS, за да запишете гласа си.";

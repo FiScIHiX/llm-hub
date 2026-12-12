@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "สเปน (ละตินอเมริกา)";
 "premium_benefits_title" = "สิทธิประโยชน์พรีเมียม";
 "premium_benefits_subtitle" = "ทุกอย่างที่พรีเมียมของคุณปลดล็อก";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "โคลนเสียง (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "โคลนเสียงของคุณเองบนอุปกรณ์นี้ (ภาษาอังกฤษ)";
+"pocket_tts_active_voice" = "เสียงที่โคลน: %@";
+"pocket_tts_intro" = "Pocket TTS อ่านข้อความภาษาอังกฤษด้วยเสียงที่โคลนจากเสียงพูด 3 ถึง 30 วินาที ทุกอย่างทำงานบน iPhone เครื่องนี้และไม่มีการอัปโหลดเสียงใดๆ ภาษาอื่นยังคงใช้เสียงของ iOS";
+"pocket_tts_model_section" = "โมเดล";
+"pocket_tts_model_name" = "Pocket TTS (ภาษาอังกฤษ, ONNX)";
+"pocket_tts_download" = "ดาวน์โหลด (%@)";
+"pocket_tts_downloading" = "กำลังดาวน์โหลด %d%%";
+"pocket_tts_model_ready" = "ติดตั้งแล้ว";
+"pocket_tts_delete_model" = "ลบโมเดล";
+"pocket_tts_download_failed" = "ดาวน์โหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง";
+"pocket_tts_model_missing" = "ดาวน์โหลดโมเดล Pocket TTS ก่อน";
+"pocket_tts_voices_section" = "เสียง";
+"pocket_tts_system_voice" = "เสียงระบบ iOS";
+"pocket_tts_no_voices" = "ยังไม่มีเสียงที่โคลน";
+"pocket_tts_record" = "บันทึกเสียง";
+"pocket_tts_import" = "นำเข้าไฟล์เสียง";
+"pocket_tts_recording_hint" = "อ่านข้อความภาษาอังกฤษใดก็ได้ออกเสียงให้ชัดเจนในที่เงียบ บันทึกอย่างน้อย 3 วินาที การบันทึกจะหยุดหลังจาก 30 วินาที";
+"pocket_tts_stop_and_clone" = "หยุดและโคลน";
+"pocket_tts_cloning" = "กำลังโคลนเสียง…";
+"pocket_tts_preview" = "เล่นตัวอย่าง";
+"pocket_tts_rename" = "เปลี่ยนชื่อ";
+"pocket_tts_voice_name" = "ชื่อเสียง";
+"pocket_tts_voice_default_name" = "เสียงของฉัน %d";
+"pocket_tts_error_short" = "การบันทึกสั้นเกินไป ใช้เสียงพูดอย่างน้อย 3 วินาที";
+"pocket_tts_error_silent" = "ไม่พบเสียงพูดในการบันทึก";
+"pocket_tts_error_unreadable" = "ไม่สามารถอ่านไฟล์เสียงนี้ได้";
+"pocket_tts_mic_denied" = "อนุญาตการเข้าถึงไมโครโฟนในการตั้งค่า iOS เพื่อบันทึกเสียงของคุณ";

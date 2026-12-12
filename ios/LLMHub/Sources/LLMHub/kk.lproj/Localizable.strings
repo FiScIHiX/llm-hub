@@ -778,3 +778,33 @@
 "lang_spanish_latin_america" = "Испан тілі (Латын Америкасы)";
 "premium_benefits_title" = "Premium артықшылықтары";
 "premium_benefits_subtitle" = "Premium ашатын барлық мүмкіндік";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Дауысты клондау (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Өз дауысыңызды осы құрылғыда клондаңыз (ағылшын)";
+"pocket_tts_active_voice" = "Клондалған дауыс: %@";
+"pocket_tts_intro" = "Pocket TTS ағылшын мәтінін 3 пен 30 секунд аралығындағы сөйлеуден клондалған дауыспен оқиды. Барлығы осы iPhone-да жұмыс істейді, ешқандай аудио жүктелмейді. Басқа тілдер iOS дауысын қолдана береді.";
+"pocket_tts_model_section" = "Модель";
+"pocket_tts_model_name" = "Pocket TTS (ағылшын, ONNX)";
+"pocket_tts_download" = "Жүктеп алу (%@)";
+"pocket_tts_downloading" = "Жүктелуде %d%%";
+"pocket_tts_model_ready" = "Орнатылған";
+"pocket_tts_delete_model" = "Модельді жою";
+"pocket_tts_download_failed" = "Жүктеп алу сәтсіз аяқталды. Байланысты тексеріп, қайталап көріңіз.";
+"pocket_tts_model_missing" = "Алдымен Pocket TTS моделін жүктеп алыңыз.";
+"pocket_tts_voices_section" = "Дауыстар";
+"pocket_tts_system_voice" = "iOS жүйелік дауысы";
+"pocket_tts_no_voices" = "Әзірге клондалған дауыс жоқ.";
+"pocket_tts_record" = "Дауыс жазу";
+"pocket_tts_import" = "Аудиофайлды импорттау";
+"pocket_tts_recording_hint" = "Кез келген ағылшын мәтінін тыныш жерде анық дауыстап оқыңыз. Кемінде 3 секунд жазыңыз; жазу 30 секундтан кейін тоқтайды.";
+"pocket_tts_stop_and_clone" = "Тоқтату және клондау";
+"pocket_tts_cloning" = "Дауыс клондалуда…";
+"pocket_tts_preview" = "Үлгіні тыңдау";
+"pocket_tts_rename" = "Атын өзгерту";
+"pocket_tts_voice_name" = "Дауыс атауы";
+"pocket_tts_voice_default_name" = "Менің дауысым %d";
+"pocket_tts_error_short" = "Жазба тым қысқа. Кемінде 3 секунд сөйлеу қажет.";
+"pocket_tts_error_silent" = "Жазбадан сөйлеу табылмады.";
+"pocket_tts_error_unreadable" = "Бұл аудиофайлды оқу мүмкін емес.";
+"pocket_tts_mic_denied" = "Дауысыңызды жазу үшін iOS параметрлерінде микрофонға рұқсат беріңіз.";

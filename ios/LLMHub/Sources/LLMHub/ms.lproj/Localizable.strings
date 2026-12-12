@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Sepanyol (Amerika Latin)";
 "premium_benefits_title" = "Faedah Premium";
 "premium_benefits_subtitle" = "Semua yang dibuka oleh Premium anda";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Pengklonan suara (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Klon suara anda sendiri pada peranti ini (Inggeris)";
+"pocket_tts_active_voice" = "Suara klon: %@";
+"pocket_tts_intro" = "Pocket TTS membaca teks bahasa Inggeris dengan suara yang diklon daripada 3 hingga 30 saat pertuturan. Semuanya berjalan pada iPhone ini dan tiada audio dimuat naik. Bahasa lain kekal menggunakan suara iOS.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (Inggeris, ONNX)";
+"pocket_tts_download" = "Muat turun (%@)";
+"pocket_tts_downloading" = "Memuat turun %d%%";
+"pocket_tts_model_ready" = "Dipasang";
+"pocket_tts_delete_model" = "Padam model";
+"pocket_tts_download_failed" = "Muat turun gagal. Semak sambungan anda dan cuba lagi.";
+"pocket_tts_model_missing" = "Muat turun model Pocket TTS dahulu.";
+"pocket_tts_voices_section" = "Suara";
+"pocket_tts_system_voice" = "Suara sistem iOS";
+"pocket_tts_no_voices" = "Belum ada suara klon.";
+"pocket_tts_record" = "Rakam suara";
+"pocket_tts_import" = "Import fail audio";
+"pocket_tts_recording_hint" = "Baca mana-mana teks bahasa Inggeris dengan jelas di tempat yang senyap. Rakam sekurang-kurangnya 3 saat; rakaman berhenti selepas 30 saat.";
+"pocket_tts_stop_and_clone" = "Henti dan klon";
+"pocket_tts_cloning" = "Mengklon suara…";
+"pocket_tts_preview" = "Main sampel";
+"pocket_tts_rename" = "Namakan semula";
+"pocket_tts_voice_name" = "Nama suara";
+"pocket_tts_voice_default_name" = "Suara saya %d";
+"pocket_tts_error_short" = "Rakaman terlalu pendek. Gunakan sekurang-kurangnya 3 saat pertuturan.";
+"pocket_tts_error_silent" = "Tiada pertuturan ditemui dalam rakaman.";
+"pocket_tts_error_unreadable" = "Fail audio ini tidak dapat dibaca.";
+"pocket_tts_mic_denied" = "Benarkan akses mikrofon dalam Tetapan iOS untuk merakam suara anda.";

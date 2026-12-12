@@ -1,0 +1,3 @@
+onnxruntime.xcframework/
+Sources/PocketTTSCore/ort/
+LICENSE-onnxruntime

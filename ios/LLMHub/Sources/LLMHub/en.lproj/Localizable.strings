@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Spanish (Latin America)";
 "premium_benefits_title" = "Premium benefits";
 "premium_benefits_subtitle" = "Everything your Premium unlocks";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Voice cloning (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Clone your own voice on this device (English)";
+"pocket_tts_active_voice" = "Cloned voice: %@";
+"pocket_tts_intro" = "Pocket TTS reads English text in a voice cloned from 3 to 30 seconds of speech. Everything runs on this iPhone and no audio is uploaded. Other languages keep the iOS voice.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (English, ONNX)";
+"pocket_tts_download" = "Download (%@)";
+"pocket_tts_downloading" = "Downloading %d%%";
+"pocket_tts_model_ready" = "Installed";
+"pocket_tts_delete_model" = "Delete model";
+"pocket_tts_download_failed" = "The download failed. Check your connection and try again.";
+"pocket_tts_model_missing" = "Download the Pocket TTS model first.";
+"pocket_tts_voices_section" = "Voices";
+"pocket_tts_system_voice" = "iOS system voice";
+"pocket_tts_no_voices" = "No cloned voices yet.";
+"pocket_tts_record" = "Record voice";
+"pocket_tts_import" = "Import audio file";
+"pocket_tts_recording_hint" = "Read any English text aloud, clearly and in a quiet place. Record at least 3 seconds; recording stops after 30 seconds.";
+"pocket_tts_stop_and_clone" = "Stop and clone";
+"pocket_tts_cloning" = "Cloning voice…";
+"pocket_tts_preview" = "Play sample";
+"pocket_tts_rename" = "Rename";
+"pocket_tts_voice_name" = "Voice name";
+"pocket_tts_voice_default_name" = "My voice %d";
+"pocket_tts_error_short" = "The recording is too short. Use at least 3 seconds of speech.";
+"pocket_tts_error_silent" = "No speech was found in the recording.";
+"pocket_tts_error_unreadable" = "This audio file cannot be read.";
+"pocket_tts_mic_denied" = "Allow microphone access in iOS Settings to record your voice.";

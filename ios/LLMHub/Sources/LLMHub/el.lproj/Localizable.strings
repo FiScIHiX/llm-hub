@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Ισπανικά (Λατινική Αμερική)";
 "premium_benefits_title" = "Πλεονεκτήματα Premium";
 "premium_benefits_subtitle" = "Όλα όσα ξεκλειδώνει το Premium σου";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Κλωνοποίηση φωνής (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Κλωνοποιήστε τη φωνή σας σε αυτή τη συσκευή (αγγλικά)";
+"pocket_tts_active_voice" = "Κλωνοποιημένη φωνή: %@";
+"pocket_tts_intro" = "Το Pocket TTS διαβάζει αγγλικό κείμενο με φωνή που κλωνοποιείται από 3 έως 30 δευτερόλεπτα ομιλίας. Όλα εκτελούνται σε αυτό το iPhone και δεν ανεβαίνει κανένας ήχος. Οι άλλες γλώσσες κρατούν τη φωνή του iOS.";
+"pocket_tts_model_section" = "Μοντέλο";
+"pocket_tts_model_name" = "Pocket TTS (αγγλικά, ONNX)";
+"pocket_tts_download" = "Λήψη (%@)";
+"pocket_tts_downloading" = "Λήψη %d%%";
+"pocket_tts_model_ready" = "Εγκαταστάθηκε";
+"pocket_tts_delete_model" = "Διαγραφή μοντέλου";
+"pocket_tts_download_failed" = "Η λήψη απέτυχε. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.";
+"pocket_tts_model_missing" = "Κατεβάστε πρώτα το μοντέλο Pocket TTS.";
+"pocket_tts_voices_section" = "Φωνές";
+"pocket_tts_system_voice" = "Φωνή συστήματος iOS";
+"pocket_tts_no_voices" = "Δεν υπάρχουν ακόμη κλωνοποιημένες φωνές.";
+"pocket_tts_record" = "Ηχογράφηση φωνής";
+"pocket_tts_import" = "Εισαγωγή αρχείου ήχου";
+"pocket_tts_recording_hint" = "Διαβάστε δυνατά οποιοδήποτε αγγλικό κείμενο, καθαρά και σε ήσυχο μέρος. Ηχογραφήστε τουλάχιστον 3 δευτερόλεπτα· η ηχογράφηση σταματά μετά από 30 δευτερόλεπτα.";
+"pocket_tts_stop_and_clone" = "Διακοπή και κλωνοποίηση";
+"pocket_tts_cloning" = "Κλωνοποίηση φωνής…";
+"pocket_tts_preview" = "Αναπαραγωγή δείγματος";
+"pocket_tts_rename" = "Μετονομασία";
+"pocket_tts_voice_name" = "Όνομα φωνής";
+"pocket_tts_voice_default_name" = "Η φωνή μου %d";
+"pocket_tts_error_short" = "Η ηχογράφηση είναι πολύ σύντομη. Χρησιμοποιήστε τουλάχιστον 3 δευτερόλεπτα ομιλίας.";
+"pocket_tts_error_silent" = "Δεν βρέθηκε ομιλία στην ηχογράφηση.";
+"pocket_tts_error_unreadable" = "Αυτό το αρχείο ήχου δεν μπορεί να διαβαστεί.";
+"pocket_tts_mic_denied" = "Επιτρέψτε την πρόσβαση στο μικρόφωνο στις Ρυθμίσεις του iOS για να ηχογραφήσετε τη φωνή σας.";

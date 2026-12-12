@@ -801,3 +801,33 @@
 "lang_spanish_latin_america" = "Испанский (Латинская Америка)";
 "premium_benefits_title" = "Преимущества Premium";
 "premium_benefits_subtitle" = "Всё, что открывает ваш Premium";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Клонирование голоса (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Клонируйте свой голос на этом устройстве (английский)";
+"pocket_tts_active_voice" = "Клонированный голос: %@";
+"pocket_tts_intro" = "Pocket TTS читает английский текст голосом, клонированным из записи речи длиной от 3 до 30 секунд. Всё работает на этом iPhone, звук никуда не отправляется. Для других языков остаётся голос iOS.";
+"pocket_tts_model_section" = "Модель";
+"pocket_tts_model_name" = "Pocket TTS (английский, ONNX)";
+"pocket_tts_download" = "Скачать (%@)";
+"pocket_tts_downloading" = "Загрузка %d%%";
+"pocket_tts_model_ready" = "Установлена";
+"pocket_tts_delete_model" = "Удалить модель";
+"pocket_tts_download_failed" = "Не удалось скачать. Проверьте подключение и повторите попытку.";
+"pocket_tts_model_missing" = "Сначала скачайте модель Pocket TTS.";
+"pocket_tts_voices_section" = "Голоса";
+"pocket_tts_system_voice" = "Системный голос iOS";
+"pocket_tts_no_voices" = "Клонированных голосов пока нет.";
+"pocket_tts_record" = "Записать голос";
+"pocket_tts_import" = "Импортировать аудиофайл";
+"pocket_tts_recording_hint" = "Прочитайте вслух любой английский текст, чётко и в тихом месте. Запишите не менее 3 секунд; запись остановится через 30 секунд.";
+"pocket_tts_stop_and_clone" = "Остановить и клонировать";
+"pocket_tts_cloning" = "Клонирование голоса…";
+"pocket_tts_preview" = "Прослушать пример";
+"pocket_tts_rename" = "Переименовать";
+"pocket_tts_voice_name" = "Название голоса";
+"pocket_tts_voice_default_name" = "Мой голос %d";
+"pocket_tts_error_short" = "Запись слишком короткая. Нужно не менее 3 секунд речи.";
+"pocket_tts_error_silent" = "В записи не найдена речь.";
+"pocket_tts_error_unreadable" = "Не удаётся прочитать этот аудиофайл.";
+"pocket_tts_mic_denied" = "Разрешите доступ к микрофону в Настройках iOS, чтобы записать свой голос.";

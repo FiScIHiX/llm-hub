@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "Spanyol (Amerika Latin)";
 "premium_benefits_title" = "Manfaat Premium";
 "premium_benefits_subtitle" = "Semua yang dibuka oleh Premium kamu";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Kloning suara (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Kloning suara Anda sendiri di perangkat ini (Inggris)";
+"pocket_tts_active_voice" = "Suara kloning: %@";
+"pocket_tts_intro" = "Pocket TTS membacakan teks bahasa Inggris dengan suara yang dikloning dari 3 sampai 30 detik ucapan. Semuanya berjalan di iPhone ini dan tidak ada audio yang diunggah. Bahasa lain tetap memakai suara iOS.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (Inggris, ONNX)";
+"pocket_tts_download" = "Unduh (%@)";
+"pocket_tts_downloading" = "Mengunduh %d%%";
+"pocket_tts_model_ready" = "Terpasang";
+"pocket_tts_delete_model" = "Hapus model";
+"pocket_tts_download_failed" = "Unduhan gagal. Periksa koneksi Anda lalu coba lagi.";
+"pocket_tts_model_missing" = "Unduh model Pocket TTS terlebih dahulu.";
+"pocket_tts_voices_section" = "Suara";
+"pocket_tts_system_voice" = "Suara sistem iOS";
+"pocket_tts_no_voices" = "Belum ada suara kloning.";
+"pocket_tts_record" = "Rekam suara";
+"pocket_tts_import" = "Impor file audio";
+"pocket_tts_recording_hint" = "Bacakan teks bahasa Inggris apa saja dengan jelas di tempat yang tenang. Rekam minimal 3 detik; perekaman berhenti setelah 30 detik.";
+"pocket_tts_stop_and_clone" = "Hentikan dan kloning";
+"pocket_tts_cloning" = "Mengkloning suara…";
+"pocket_tts_preview" = "Putar contoh";
+"pocket_tts_rename" = "Ganti nama";
+"pocket_tts_voice_name" = "Nama suara";
+"pocket_tts_voice_default_name" = "Suara saya %d";
+"pocket_tts_error_short" = "Rekaman terlalu pendek. Gunakan minimal 3 detik ucapan.";
+"pocket_tts_error_silent" = "Tidak ada ucapan yang ditemukan dalam rekaman.";
+"pocket_tts_error_unreadable" = "File audio ini tidak dapat dibaca.";
+"pocket_tts_mic_denied" = "Izinkan akses mikrofon di Pengaturan iOS untuk merekam suara Anda.";

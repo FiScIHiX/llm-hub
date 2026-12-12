@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "Spaans (Latijns-Amerika)";
 "premium_benefits_title" = "Premium-voordelen";
 "premium_benefits_subtitle" = "Alles wat je Premium ontgrendelt";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Stem klonen (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Kloon je eigen stem op dit apparaat (Engels)";
+"pocket_tts_active_voice" = "Gekloonde stem: %@";
+"pocket_tts_intro" = "Pocket TTS leest Engelse tekst voor met een stem die is gekloond uit 3 tot 30 seconden spraak. Alles draait op deze iPhone en er wordt geen audio geüpload. Andere talen houden de iOS-stem.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (Engels, ONNX)";
+"pocket_tts_download" = "Downloaden (%@)";
+"pocket_tts_downloading" = "Downloaden %d%%";
+"pocket_tts_model_ready" = "Geïnstalleerd";
+"pocket_tts_delete_model" = "Model verwijderen";
+"pocket_tts_download_failed" = "Het downloaden is mislukt. Controleer je verbinding en probeer het opnieuw.";
+"pocket_tts_model_missing" = "Download eerst het Pocket TTS-model.";
+"pocket_tts_voices_section" = "Stemmen";
+"pocket_tts_system_voice" = "iOS-systeemstem";
+"pocket_tts_no_voices" = "Nog geen gekloonde stemmen.";
+"pocket_tts_record" = "Stem opnemen";
+"pocket_tts_import" = "Audiobestand importeren";
+"pocket_tts_recording_hint" = "Lees een willekeurige Engelse tekst duidelijk voor op een rustige plek. Neem minstens 3 seconden op; de opname stopt na 30 seconden.";
+"pocket_tts_stop_and_clone" = "Stoppen en klonen";
+"pocket_tts_cloning" = "Stem wordt gekloond…";
+"pocket_tts_preview" = "Voorbeeld afspelen";
+"pocket_tts_rename" = "Wijzig naam";
+"pocket_tts_voice_name" = "Naam van de stem";
+"pocket_tts_voice_default_name" = "Mijn stem %d";
+"pocket_tts_error_short" = "De opname is te kort. Gebruik minstens 3 seconden spraak.";
+"pocket_tts_error_silent" = "Er is geen spraak gevonden in de opname.";
+"pocket_tts_error_unreadable" = "Dit audiobestand kan niet worden gelezen.";
+"pocket_tts_mic_denied" = "Sta microfoontoegang toe in de iOS-instellingen om je stem op te nemen.";

@@ -778,3 +778,33 @@
 "lang_spanish_latin_america" = "Španělština (Latinská Amerika)";
 "premium_benefits_title" = "Výhody Premium";
 "premium_benefits_subtitle" = "Vše, co vám Premium odemyká";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Klonování hlasu (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Naklonujte si vlastní hlas v tomto zařízení (angličtina)";
+"pocket_tts_active_voice" = "Naklonovaný hlas: %@";
+"pocket_tts_intro" = "Pocket TTS čte anglický text hlasem naklonovaným ze 3 až 30 sekund řeči. Vše běží na tomto iPhonu a žádný zvuk se neodesílá. Ostatní jazyky dál používají hlas iOS.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (angličtina, ONNX)";
+"pocket_tts_download" = "Stáhnout (%@)";
+"pocket_tts_downloading" = "Stahování %d %%";
+"pocket_tts_model_ready" = "Nainstalováno";
+"pocket_tts_delete_model" = "Smazat model";
+"pocket_tts_download_failed" = "Stahování selhalo. Zkontrolujte připojení a zkuste to znovu.";
+"pocket_tts_model_missing" = "Nejprve stáhněte model Pocket TTS.";
+"pocket_tts_voices_section" = "Hlasy";
+"pocket_tts_system_voice" = "Systémový hlas iOS";
+"pocket_tts_no_voices" = "Zatím žádné naklonované hlasy.";
+"pocket_tts_record" = "Nahrát hlas";
+"pocket_tts_import" = "Importovat zvukový soubor";
+"pocket_tts_recording_hint" = "Přečtěte nahlas libovolný anglický text, zřetelně a v tichém prostředí. Nahrajte alespoň 3 sekundy; nahrávání se zastaví po 30 sekundách.";
+"pocket_tts_stop_and_clone" = "Zastavit a naklonovat";
+"pocket_tts_cloning" = "Klonování hlasu…";
+"pocket_tts_preview" = "Přehrát ukázku";
+"pocket_tts_rename" = "Přejmenovat";
+"pocket_tts_voice_name" = "Název hlasu";
+"pocket_tts_voice_default_name" = "Můj hlas %d";
+"pocket_tts_error_short" = "Nahrávka je příliš krátká. Použijte alespoň 3 sekundy řeči.";
+"pocket_tts_error_silent" = "V nahrávce nebyla nalezena řeč.";
+"pocket_tts_error_unreadable" = "Tento zvukový soubor nelze přečíst.";
+"pocket_tts_mic_denied" = "Povolte přístup k mikrofonu v Nastavení iOS, abyste mohli nahrát svůj hlas.";

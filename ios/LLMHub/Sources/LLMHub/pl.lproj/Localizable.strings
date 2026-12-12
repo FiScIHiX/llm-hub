@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "Hiszpański (Ameryka Łacińska)";
 "premium_benefits_title" = "Korzyści Premium";
 "premium_benefits_subtitle" = "Wszystko, co odblokowuje Twoje Premium";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Klonowanie głosu (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Sklonuj własny głos na tym urządzeniu (angielski)";
+"pocket_tts_active_voice" = "Sklonowany głos: %@";
+"pocket_tts_intro" = "Pocket TTS czyta teksty po angielsku głosem sklonowanym z 3 do 30 sekund mowy. Wszystko działa na tym iPhonie i żadne nagranie nie jest wysyłane. Pozostałe języki nadal używają głosu iOS.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (angielski, ONNX)";
+"pocket_tts_download" = "Pobierz (%@)";
+"pocket_tts_downloading" = "Pobieranie %d%%";
+"pocket_tts_model_ready" = "Zainstalowano";
+"pocket_tts_delete_model" = "Usuń model";
+"pocket_tts_download_failed" = "Pobieranie nie powiodło się. Sprawdź połączenie i spróbuj ponownie.";
+"pocket_tts_model_missing" = "Najpierw pobierz model Pocket TTS.";
+"pocket_tts_voices_section" = "Głosy";
+"pocket_tts_system_voice" = "Głos systemowy iOS";
+"pocket_tts_no_voices" = "Nie ma jeszcze sklonowanych głosów.";
+"pocket_tts_record" = "Nagraj głos";
+"pocket_tts_import" = "Importuj plik audio";
+"pocket_tts_recording_hint" = "Przeczytaj na głos dowolny angielski tekst, wyraźnie i w cichym miejscu. Nagraj co najmniej 3 sekundy; nagrywanie kończy się po 30 sekundach.";
+"pocket_tts_stop_and_clone" = "Zatrzymaj i sklonuj";
+"pocket_tts_cloning" = "Klonowanie głosu…";
+"pocket_tts_preview" = "Odtwórz próbkę";
+"pocket_tts_rename" = "Zmień nazwę";
+"pocket_tts_voice_name" = "Nazwa głosu";
+"pocket_tts_voice_default_name" = "Mój głos %d";
+"pocket_tts_error_short" = "Nagranie jest za krótkie. Użyj co najmniej 3 sekund mowy.";
+"pocket_tts_error_silent" = "W nagraniu nie znaleziono mowy.";
+"pocket_tts_error_unreadable" = "Nie można odczytać tego pliku audio.";
+"pocket_tts_mic_denied" = "Zezwól na dostęp do mikrofonu w Ustawieniach iOS, aby nagrać swój głos.";

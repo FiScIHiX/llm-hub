@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "الإسبانية (أمريكا اللاتينية)";
 "premium_benefits_title" = "مزايا Premium";
 "premium_benefits_subtitle" = "كل ما يفتحه لك Premium";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "استنساخ الصوت (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "استنسخ صوتك على هذا الجهاز (الإنجليزية)";
+"pocket_tts_active_voice" = "الصوت المستنسخ: %@";
+"pocket_tts_intro" = "يقرأ Pocket TTS النصوص الإنجليزية بصوت مستنسخ من 3 إلى 30 ثانية من الكلام. كل شيء يعمل على هذا الـ iPhone ولا يُرفع أي صوت. تبقى اللغات الأخرى بصوت iOS.";
+"pocket_tts_model_section" = "النموذج";
+"pocket_tts_model_name" = "Pocket TTS (الإنجليزية، ONNX)";
+"pocket_tts_download" = "تنزيل (%@)";
+"pocket_tts_downloading" = "جارٍ التنزيل %d%%";
+"pocket_tts_model_ready" = "مثبّت";
+"pocket_tts_delete_model" = "حذف النموذج";
+"pocket_tts_download_failed" = "فشل التنزيل. تحقّق من اتصالك وحاول مرة أخرى.";
+"pocket_tts_model_missing" = "نزّل نموذج Pocket TTS أولًا.";
+"pocket_tts_voices_section" = "الأصوات";
+"pocket_tts_system_voice" = "صوت نظام iOS";
+"pocket_tts_no_voices" = "لا توجد أصوات مستنسخة بعد.";
+"pocket_tts_record" = "تسجيل الصوت";
+"pocket_tts_import" = "استيراد ملف صوتي";
+"pocket_tts_recording_hint" = "اقرأ بصوت عالٍ أي نص إنجليزي بوضوح وفي مكان هادئ. سجّل 3 ثوانٍ على الأقل؛ يتوقف التسجيل بعد 30 ثانية.";
+"pocket_tts_stop_and_clone" = "إيقاف واستنساخ";
+"pocket_tts_cloning" = "جارٍ استنساخ الصوت…";
+"pocket_tts_preview" = "تشغيل عيّنة";
+"pocket_tts_rename" = "إعادة التسمية";
+"pocket_tts_voice_name" = "اسم الصوت";
+"pocket_tts_voice_default_name" = "صوتي %d";
+"pocket_tts_error_short" = "التسجيل قصير جدًا. استخدم 3 ثوانٍ على الأقل من الكلام.";
+"pocket_tts_error_silent" = "لم يُعثر على كلام في التسجيل.";
+"pocket_tts_error_unreadable" = "تعذّرت قراءة هذا الملف الصوتي.";
+"pocket_tts_mic_denied" = "اسمح بالوصول إلى الميكروفون في إعدادات iOS لتسجيل صوتك.";

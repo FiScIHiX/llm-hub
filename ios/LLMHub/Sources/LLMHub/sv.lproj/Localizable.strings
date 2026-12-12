@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Spanska (Latinamerika)";
 "premium_benefits_title" = "Premium-förmåner";
 "premium_benefits_subtitle" = "Allt som din Premium låser upp";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Röstkloning (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Klona din egen röst på enheten (engelska)";
+"pocket_tts_active_voice" = "Klonad röst: %@";
+"pocket_tts_intro" = "Pocket TTS läser engelsk text med en röst som klonas från 3 till 30 sekunder tal. Allt körs på den här iPhonen och inget ljud laddas upp. Andra språk behåller iOS-rösten.";
+"pocket_tts_model_section" = "Modell";
+"pocket_tts_model_name" = "Pocket TTS (engelska, ONNX)";
+"pocket_tts_download" = "Ladda ned (%@)";
+"pocket_tts_downloading" = "Laddar ned %d %%";
+"pocket_tts_model_ready" = "Installerad";
+"pocket_tts_delete_model" = "Radera modell";
+"pocket_tts_download_failed" = "Nedladdningen misslyckades. Kontrollera anslutningen och försök igen.";
+"pocket_tts_model_missing" = "Ladda först ned Pocket TTS-modellen.";
+"pocket_tts_voices_section" = "Röster";
+"pocket_tts_system_voice" = "iOS-systemröst";
+"pocket_tts_no_voices" = "Inga klonade röster än.";
+"pocket_tts_record" = "Spela in röst";
+"pocket_tts_import" = "Importera ljudfil";
+"pocket_tts_recording_hint" = "Läs valfri engelsk text högt, tydligt och på en lugn plats. Spela in minst 3 sekunder; inspelningen stoppas efter 30 sekunder.";
+"pocket_tts_stop_and_clone" = "Stoppa och klona";
+"pocket_tts_cloning" = "Klonar röst…";
+"pocket_tts_preview" = "Spela upp prov";
+"pocket_tts_rename" = "Byt namn";
+"pocket_tts_voice_name" = "Röstens namn";
+"pocket_tts_voice_default_name" = "Min röst %d";
+"pocket_tts_error_short" = "Inspelningen är för kort. Använd minst 3 sekunder tal.";
+"pocket_tts_error_silent" = "Inget tal hittades i inspelningen.";
+"pocket_tts_error_unreadable" = "Ljudfilen kan inte läsas.";
+"pocket_tts_mic_denied" = "Tillåt mikrofonåtkomst i iOS-inställningarna för att spela in din röst.";

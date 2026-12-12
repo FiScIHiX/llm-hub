@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "اسپانیایی (آمریکای لاتین)";
 "premium_benefits_title" = "مزایای Premium";
 "premium_benefits_subtitle" = "همه امکاناتی که Premium برایتان باز می‌کند";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "شبیه‌سازی صدا (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "صدای خودتان را روی این دستگاه شبیه‌سازی کنید (انگلیسی)";
+"pocket_tts_active_voice" = "صدای شبیه‌سازی‌شده: %@";
+"pocket_tts_intro" = "Pocket TTS متن‌های انگلیسی را با صدایی می‌خواند که از ۳ تا ۳۰ ثانیه گفتار شبیه‌سازی شده است. همه‌چیز روی همین iPhone اجرا می‌شود و هیچ صدایی بارگذاری نمی‌شود. زبان‌های دیگر همچنان از صدای iOS استفاده می‌کنند.";
+"pocket_tts_model_section" = "مدل";
+"pocket_tts_model_name" = "Pocket TTS (انگلیسی، ONNX)";
+"pocket_tts_download" = "دانلود (%@)";
+"pocket_tts_downloading" = "در حال دانلود %d%%";
+"pocket_tts_model_ready" = "نصب شد";
+"pocket_tts_delete_model" = "حذف مدل";
+"pocket_tts_download_failed" = "دانلود ناموفق بود. اتصال خود را بررسی کنید و دوباره امتحان کنید.";
+"pocket_tts_model_missing" = "ابتدا مدل Pocket TTS را دانلود کنید.";
+"pocket_tts_voices_section" = "صداها";
+"pocket_tts_system_voice" = "صدای سیستم iOS";
+"pocket_tts_no_voices" = "هنوز صدای شبیه‌سازی‌شده‌ای وجود ندارد.";
+"pocket_tts_record" = "ضبط صدا";
+"pocket_tts_import" = "وارد کردن فایل صوتی";
+"pocket_tts_recording_hint" = "هر متن انگلیسی را واضح و در مکانی آرام با صدای بلند بخوانید. دست‌کم ۳ ثانیه ضبط کنید؛ ضبط پس از ۳۰ ثانیه متوقف می‌شود.";
+"pocket_tts_stop_and_clone" = "توقف و شبیه‌سازی";
+"pocket_tts_cloning" = "در حال شبیه‌سازی صدا…";
+"pocket_tts_preview" = "پخش نمونه";
+"pocket_tts_rename" = "تغییر نام";
+"pocket_tts_voice_name" = "نام صدا";
+"pocket_tts_voice_default_name" = "صدای من %d";
+"pocket_tts_error_short" = "ضبط خیلی کوتاه است. دست‌کم ۳ ثانیه گفتار لازم است.";
+"pocket_tts_error_silent" = "در ضبط هیچ گفتاری پیدا نشد.";
+"pocket_tts_error_unreadable" = "این فایل صوتی قابل خواندن نیست.";
+"pocket_tts_mic_denied" = "برای ضبط صدایتان، دسترسی به میکروفون را در تنظیمات iOS مجاز کنید.";

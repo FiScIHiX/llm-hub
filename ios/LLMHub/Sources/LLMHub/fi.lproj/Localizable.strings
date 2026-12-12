@@ -817,3 +817,33 @@
 "lang_spanish_latin_america" = "Espanja (Latinalainen Amerikka)";
 "premium_benefits_title" = "Premium-edut";
 "premium_benefits_subtitle" = "Kaikki, mitä Premium avaa sinulle";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Äänen kloonaus (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Kloonaa oma äänesi tällä laitteella (englanti)";
+"pocket_tts_active_voice" = "Kloonattu ääni: %@";
+"pocket_tts_intro" = "Pocket TTS lukee englanninkielistä tekstiä äänellä, joka kloonataan 3-30 sekunnin puheesta. Kaikki toimii tällä iPhonella, eikä ääntä ladata minnekään. Muut kielet käyttävät edelleen iOS-ääntä.";
+"pocket_tts_model_section" = "Malli";
+"pocket_tts_model_name" = "Pocket TTS (englanti, ONNX)";
+"pocket_tts_download" = "Lataa (%@)";
+"pocket_tts_downloading" = "Ladataan %d %%";
+"pocket_tts_model_ready" = "Asennettu";
+"pocket_tts_delete_model" = "Poista malli";
+"pocket_tts_download_failed" = "Lataus epäonnistui. Tarkista yhteys ja yritä uudelleen.";
+"pocket_tts_model_missing" = "Lataa ensin Pocket TTS -malli.";
+"pocket_tts_voices_section" = "Äänet";
+"pocket_tts_system_voice" = "iOS-järjestelmän ääni";
+"pocket_tts_no_voices" = "Ei vielä kloonattuja ääniä.";
+"pocket_tts_record" = "Nauhoita ääni";
+"pocket_tts_import" = "Tuo äänitiedosto";
+"pocket_tts_recording_hint" = "Lue mitä tahansa englanninkielistä tekstiä ääneen selkeästi ja hiljaisessa paikassa. Nauhoita vähintään 3 sekuntia; nauhoitus päättyy 30 sekunnin kohdalla.";
+"pocket_tts_stop_and_clone" = "Lopeta ja kloonaa";
+"pocket_tts_cloning" = "Ääntä kloonataan…";
+"pocket_tts_preview" = "Toista näyte";
+"pocket_tts_rename" = "Nimeä uudelleen";
+"pocket_tts_voice_name" = "Äänen nimi";
+"pocket_tts_voice_default_name" = "Oma ääni %d";
+"pocket_tts_error_short" = "Nauhoitus on liian lyhyt. Käytä vähintään 3 sekuntia puhetta.";
+"pocket_tts_error_silent" = "Nauhoituksesta ei löytynyt puhetta.";
+"pocket_tts_error_unreadable" = "Tätä äänitiedostoa ei voi lukea.";
+"pocket_tts_mic_denied" = "Salli mikrofonin käyttö iOS-asetuksissa, jotta voit nauhoittaa äänesi.";

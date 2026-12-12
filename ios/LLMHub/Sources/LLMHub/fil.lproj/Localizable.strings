@@ -778,3 +778,33 @@
 "lang_spanish_latin_america" = "Espanyol (Latin America)";
 "premium_benefits_title" = "Mga benepisyo ng Premium";
 "premium_benefits_subtitle" = "Lahat ng naa-unlock ng Premium mo";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Pag-clone ng boses (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "I-clone ang sarili mong boses sa device na ito (Ingles)";
+"pocket_tts_active_voice" = "Na-clone na boses: %@";
+"pocket_tts_intro" = "Binabasa ng Pocket TTS ang tekstong Ingles gamit ang boses na na-clone mula sa 3 hanggang 30 segundo ng pagsasalita. Tumatakbo ang lahat sa iPhone na ito at walang audio na ina-upload. Ang ibang wika ay gagamit pa rin ng boses ng iOS.";
+"pocket_tts_model_section" = "Model";
+"pocket_tts_model_name" = "Pocket TTS (Ingles, ONNX)";
+"pocket_tts_download" = "I-download (%@)";
+"pocket_tts_downloading" = "Nagda-download %d%%";
+"pocket_tts_model_ready" = "Naka-install";
+"pocket_tts_delete_model" = "Burahin ang model";
+"pocket_tts_download_failed" = "Nabigo ang pag-download. Tingnan ang iyong koneksyon at subukan ulit.";
+"pocket_tts_model_missing" = "I-download muna ang Pocket TTS model.";
+"pocket_tts_voices_section" = "Mga boses";
+"pocket_tts_system_voice" = "System voice ng iOS";
+"pocket_tts_no_voices" = "Wala pang na-clone na boses.";
+"pocket_tts_record" = "Mag-record ng boses";
+"pocket_tts_import" = "Mag-import ng audio file";
+"pocket_tts_recording_hint" = "Basahin nang malakas ang anumang tekstong Ingles, nang malinaw at sa tahimik na lugar. Mag-record nang hindi bababa sa 3 segundo; humihinto ang pag-record pagkalipas ng 30 segundo.";
+"pocket_tts_stop_and_clone" = "Ihinto at i-clone";
+"pocket_tts_cloning" = "Kini-clone ang boses…";
+"pocket_tts_preview" = "I-play ang sample";
+"pocket_tts_rename" = "Palitan ang pangalan";
+"pocket_tts_voice_name" = "Pangalan ng boses";
+"pocket_tts_voice_default_name" = "Aking boses %d";
+"pocket_tts_error_short" = "Masyadong maikli ang recording. Gumamit ng hindi bababa sa 3 segundo ng pagsasalita.";
+"pocket_tts_error_silent" = "Walang nahanap na pagsasalita sa recording.";
+"pocket_tts_error_unreadable" = "Hindi mabasa ang audio file na ito.";
+"pocket_tts_mic_denied" = "Payagan ang access sa mikropono sa Settings ng iOS para i-record ang iyong boses.";

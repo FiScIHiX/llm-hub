@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "Tiếng Tây Ban Nha (Mỹ Latinh)";
 "premium_benefits_title" = "Quyền lợi Premium";
 "premium_benefits_subtitle" = "Mọi tính năng Premium mở khóa cho bạn";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Nhân bản giọng nói (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Nhân bản giọng của bạn trên thiết bị này (tiếng Anh)";
+"pocket_tts_active_voice" = "Giọng đã nhân bản: %@";
+"pocket_tts_intro" = "Pocket TTS đọc văn bản tiếng Anh bằng giọng được nhân bản từ 3 đến 30 giây lời nói. Mọi thứ chạy trên chiếc iPhone này và không có âm thanh nào được tải lên. Các ngôn ngữ khác vẫn dùng giọng iOS.";
+"pocket_tts_model_section" = "Mô hình";
+"pocket_tts_model_name" = "Pocket TTS (tiếng Anh, ONNX)";
+"pocket_tts_download" = "Tải xuống (%@)";
+"pocket_tts_downloading" = "Đang tải xuống %d%%";
+"pocket_tts_model_ready" = "Đã cài đặt";
+"pocket_tts_delete_model" = "Xóa mô hình";
+"pocket_tts_download_failed" = "Tải xuống không thành công. Hãy kiểm tra kết nối và thử lại.";
+"pocket_tts_model_missing" = "Hãy tải mô hình Pocket TTS trước.";
+"pocket_tts_voices_section" = "Giọng nói";
+"pocket_tts_system_voice" = "Giọng hệ thống iOS";
+"pocket_tts_no_voices" = "Chưa có giọng nhân bản nào.";
+"pocket_tts_record" = "Ghi âm giọng nói";
+"pocket_tts_import" = "Nhập tệp âm thanh";
+"pocket_tts_recording_hint" = "Đọc to bất kỳ đoạn văn tiếng Anh nào, rõ ràng và ở nơi yên tĩnh. Ghi ít nhất 3 giây; quá trình ghi dừng sau 30 giây.";
+"pocket_tts_stop_and_clone" = "Dừng và nhân bản";
+"pocket_tts_cloning" = "Đang nhân bản giọng…";
+"pocket_tts_preview" = "Phát mẫu";
+"pocket_tts_rename" = "Đổi tên";
+"pocket_tts_voice_name" = "Tên giọng";
+"pocket_tts_voice_default_name" = "Giọng của tôi %d";
+"pocket_tts_error_short" = "Bản ghi quá ngắn. Hãy dùng ít nhất 3 giây lời nói.";
+"pocket_tts_error_silent" = "Không tìm thấy lời nói trong bản ghi.";
+"pocket_tts_error_unreadable" = "Không thể đọc tệp âm thanh này.";
+"pocket_tts_mic_denied" = "Cho phép truy cập micrô trong Cài đặt iOS để ghi âm giọng của bạn.";

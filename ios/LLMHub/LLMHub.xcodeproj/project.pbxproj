@@ -46,6 +46,9 @@
 		BBEFB76ECA4FB739E947BF5D /* LLMHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8576188C8596440A08A0B171 /* LLMHubApp.swift */; };
 		CB4333B9DD904E3DBB3184F9 /* MemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27AC91B048B74436A4029665 /* MemoryStore.swift */; };
 		CB9C318430890100AF670AFF /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A587C281FC51DF179CF26022 /* SettingsScreen.swift */; };
+		PT0000010000000000PT0001 /* PocketTTS.swift in Sources */ = {isa = PBXBuildFile; fileRef = PT0000010000000000PT0002 /* PocketTTS.swift */; };
+		PT0000010000000000PT0003 /* PocketVoiceCloningScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PT0000010000000000PT0004 /* PocketVoiceCloningScreen.swift */; };
+		PT0000010000000000PT0005 /* PocketTTSCore in Frameworks */ = {isa = PBXBuildFile; productRef = PT0000010000000000PT0006 /* PocketTTSCore */; };
 		5704A6E1C2B94F0A8D3E1F01 /* StorageScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5704A6E1C2B94F0A8D3E1F02 /* StorageScreen.swift */; };
 		6A3E0C11D2B84F7A9C5E2B01 /* GeneratedMediaViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A3E0C11D2B84F7A9C5E2B02 /* GeneratedMediaViewer.swift */; };
 		CBC2016A51F62C4A68987D57 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F7A456876803C1FBBE0A211 /* ContentView.swift */; };
@@ -196,6 +199,8 @@
 		A13C12FD7143B247F19ECC27 /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fa; path = fa.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A1B2C3D4E5F600002A2B3C4D /* ThinkingComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkingComponents.swift; sourceTree = "<group>"; };
 		A488607FEE31357AEB5904DB /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		PT0000010000000000PT0002 /* PocketTTS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketTTS.swift; sourceTree = "<group>"; };
+		PT0000010000000000PT0004 /* PocketVoiceCloningScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketVoiceCloningScreen.swift; sourceTree = "<group>"; };
 		A587C281FC51DF179CF26022 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
 		5704A6E1C2B94F0A8D3E1F02 /* StorageScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScreen.swift; sourceTree = "<group>"; };
 		6A3E0C11D2B84F7A9C5E2B02 /* GeneratedMediaViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratedMediaViewer.swift; sourceTree = "<group>"; };
@@ -262,6 +267,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				24E38142303A08E70031A1EA /* WhisperWrapper in Frameworks */,
+				PT0000010000000000PT0005 /* PocketTTSCore in Frameworks */,
 				F1A2B3C4D5E6F708192A3B5B /* MagentaRuntime in Frameworks */,
 				2461869E2FB9A616005E46A3 /* StoreKit.framework in Frameworks */,
 				DC1100000000000000000005 /* LlamaCppBinary in Frameworks */,
@@ -332,6 +338,8 @@
 				05BF91E2CF47146ED081A0A8 /* ModelDownloader.swift */,
 				8E674F93296C177D68CCEFED /* ModelDownloadScreen.swift */,
 				A587C281FC51DF179CF26022 /* SettingsScreen.swift */,
+				PT0000010000000000PT0002 /* PocketTTS.swift */,
+				PT0000010000000000PT0004 /* PocketVoiceCloningScreen.swift */,
 				5704A6E1C2B94F0A8D3E1F02 /* StorageScreen.swift */,
 				6A3E0C11D2B84F7A9C5E2B02 /* GeneratedMediaViewer.swift */,
 				FA001122334455667788AACC /* StableDiffusionBackend.swift */,
@@ -420,6 +428,7 @@
 				AD000002000000000000BB08 /* LiteRTLM */,
 				MGK00001000000000000MG02 /* MediaGenerationKit */,
 				WH000001000000000000WH02 /* WhisperWrapper */,
+				PT0000010000000000PT0006 /* PocketTTSCore */,
 			);
 			productName = LLMHub;
 			productReference = 5F60B98E5AE21634E4E47E99 /* LLMHub.app */;
@@ -515,6 +524,7 @@
 				AD000002000000000000BB07 /* XCLocalSwiftPackageReference "LocalPackages/LiteRT-LM" */,
 				MGK00001000000000000MG03 /* XCLocalSwiftPackageReference "LocalPackages/media-generation-kit" */,
 				WH000001000000000000WH01 /* XCLocalSwiftPackageReference "LocalPackages/whisper-wrapper" */,
+				PT0000010000000000PT0007 /* XCLocalSwiftPackageReference "LocalPackages/pocket-tts" */,
 			);
 			projectDirPath = "";
 			projectRoot = "";
@@ -584,6 +594,8 @@
 				366119C26429D712F621B7DF /* ModelDownloadScreen.swift in Sources */,
 				B0DC2F58405BDC55315A8099 /* ModelDownloader.swift in Sources */,
 				CB9C318430890100AF670AFF /* SettingsScreen.swift in Sources */,
+				PT0000010000000000PT0001 /* PocketTTS.swift in Sources */,
+				PT0000010000000000PT0003 /* PocketVoiceCloningScreen.swift in Sources */,
 				5704A6E1C2B94F0A8D3E1F01 /* StorageScreen.swift in Sources */,
 				6A3E0C11D2B84F7A9C5E2B01 /* GeneratedMediaViewer.swift in Sources */,
 				FA001122334455667788AABB /* StableDiffusionBackend.swift in Sources */,
@@ -1045,6 +1057,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = "LocalPackages/whisper-wrapper";
 		};
+		PT0000010000000000PT0007 /* XCLocalSwiftPackageReference "LocalPackages/pocket-tts" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "LocalPackages/pocket-tts";
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -1088,6 +1104,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = WH000001000000000000WH01 /* XCLocalSwiftPackageReference "LocalPackages/whisper-wrapper" */;
 			productName = WhisperWrapper;
+		};
+		PT0000010000000000PT0006 /* PocketTTSCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = PT0000010000000000PT0007 /* XCLocalSwiftPackageReference "LocalPackages/pocket-tts" */;
+			productName = PocketTTSCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 		EE1290000000000000000001 /* ImageExtrasDeviceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageExtrasDeviceTests.swift; sourceTree = "<group>"; };

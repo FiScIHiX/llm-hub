@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "スペイン語（ラテンアメリカ）";
 "premium_benefits_title" = "Premiumの特典";
 "premium_benefits_subtitle" = "Premiumで使えるすべての機能";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "音声クローン (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "このデバイスで自分の声をクローン (英語)";
+"pocket_tts_active_voice" = "クローンした声: %@";
+"pocket_tts_intro" = "Pocket TTSは、3〜30秒の音声からクローンした声で英語のテキストを読み上げます。処理はすべてこのiPhone上で行われ、音声がアップロードされることはありません。ほかの言語はiOSの音声のままです。";
+"pocket_tts_model_section" = "モデル";
+"pocket_tts_model_name" = "Pocket TTS (英語、ONNX)";
+"pocket_tts_download" = "ダウンロード (%@)";
+"pocket_tts_downloading" = "ダウンロード中 %d%%";
+"pocket_tts_model_ready" = "インストール済み";
+"pocket_tts_delete_model" = "モデルを削除";
+"pocket_tts_download_failed" = "ダウンロードに失敗しました。接続を確認してもう一度お試しください。";
+"pocket_tts_model_missing" = "先にPocket TTSモデルをダウンロードしてください。";
+"pocket_tts_voices_section" = "声";
+"pocket_tts_system_voice" = "iOSのシステム音声";
+"pocket_tts_no_voices" = "クローンした声はまだありません。";
+"pocket_tts_record" = "声を録音";
+"pocket_tts_import" = "オーディオファイルを読み込む";
+"pocket_tts_recording_hint" = "静かな場所で、英語の文章をはっきりと読み上げてください。3秒以上録音してください。録音は30秒で止まります。";
+"pocket_tts_stop_and_clone" = "停止してクローン";
+"pocket_tts_cloning" = "声をクローンしています…";
+"pocket_tts_preview" = "サンプルを再生";
+"pocket_tts_rename" = "名前を変更";
+"pocket_tts_voice_name" = "声の名前";
+"pocket_tts_voice_default_name" = "マイボイス %d";
+"pocket_tts_error_short" = "録音が短すぎます。3秒以上話してください。";
+"pocket_tts_error_silent" = "録音から音声が見つかりませんでした。";
+"pocket_tts_error_unreadable" = "このオーディオファイルは読み込めません。";
+"pocket_tts_mic_denied" = "声を録音するには、iOSの設定でマイクへのアクセスを許可してください。";

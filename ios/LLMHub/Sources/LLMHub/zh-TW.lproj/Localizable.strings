@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "西班牙文（拉丁美洲）";
 "premium_benefits_title" = "進階版權益";
 "premium_benefits_subtitle" = "你的進階版解鎖的所有功能";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "聲音複製 (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "在此裝置上複製你自己的聲音（英文）";
+"pocket_tts_active_voice" = "複製的聲音：%@";
+"pocket_tts_intro" = "Pocket TTS 會用從 3 到 30 秒語音複製的聲音朗讀英文文字。所有處理都在這支 iPhone 上進行，不會上傳任何音訊。其他語言仍使用 iOS 語音。";
+"pocket_tts_model_section" = "模型";
+"pocket_tts_model_name" = "Pocket TTS（英文，ONNX）";
+"pocket_tts_download" = "下載（%@）";
+"pocket_tts_downloading" = "正在下載 %d%%";
+"pocket_tts_model_ready" = "已安裝";
+"pocket_tts_delete_model" = "刪除模型";
+"pocket_tts_download_failed" = "下載失敗。請檢查網路連線後再試一次。";
+"pocket_tts_model_missing" = "請先下載 Pocket TTS 模型。";
+"pocket_tts_voices_section" = "聲音";
+"pocket_tts_system_voice" = "iOS 系統語音";
+"pocket_tts_no_voices" = "尚無複製的聲音。";
+"pocket_tts_record" = "錄製聲音";
+"pocket_tts_import" = "匯入音訊檔案";
+"pocket_tts_recording_hint" = "請在安靜的地方清楚朗讀任意英文文字。至少錄製 3 秒，錄音會在 30 秒後停止。";
+"pocket_tts_stop_and_clone" = "停止並複製";
+"pocket_tts_cloning" = "正在複製聲音…";
+"pocket_tts_preview" = "播放範例";
+"pocket_tts_rename" = "重新命名";
+"pocket_tts_voice_name" = "聲音名稱";
+"pocket_tts_voice_default_name" = "我的聲音 %d";
+"pocket_tts_error_short" = "錄音太短。請至少說 3 秒。";
+"pocket_tts_error_silent" = "錄音中沒有偵測到語音。";
+"pocket_tts_error_unreadable" = "無法讀取這個音訊檔案。";
+"pocket_tts_mic_denied" = "請在 iOS 設定中允許取用麥克風，以錄製你的聲音。";

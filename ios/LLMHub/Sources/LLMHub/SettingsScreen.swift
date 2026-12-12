@@ -17,6 +17,8 @@ struct SettingsScreen: View {
     @State private var showAbout = false
     @State private var showTerms = false
     @State private var showTTSAlert = false
+    @State private var showVoiceCloning = false
+    @StateObject private var pocketVoices = PocketTtsStore.shared
     @State private var showHfTokenDialog = false
     @State private var isSyncingModels = false
     @State private var syncedModelCount: Int?
@@ -165,6 +167,18 @@ struct SettingsScreen: View {
                     .listRowBackground(Color.clear)
 
                     SettingsRow(
+                        icon: "person.wave.2.fill",
+                        titleKey: "pocket_tts_title",
+                        subtitleString: pocketVoices.selectedVoice.map {
+                            String(format: settings.localized("pocket_tts_active_voice"), $0.name)
+                        } ?? settings.localized("pocket_tts_settings_subtitle")
+                    ) {
+                        showVoiceCloning = true
+                    }
+                    .listRowInsets(EdgeInsets(top: 6, leading: 14, bottom: 6, trailing: 14))
+                    .listRowBackground(Color.clear)
+
+                    SettingsRow(
                         icon: "globe",
                         titleKey: "language",
                         subtitleString: settings.localized(settings.selectedLanguage.displayNameKey)
@@ -259,6 +273,10 @@ struct SettingsScreen: View {
         // Memory Manager Sheet
         .apolloSheet(isPresented: $showMemoryDialog) {
             MemoryManagerSheet(onDismiss: { showMemoryDialog = false })
+                .environmentObject(settings)
+        }
+        .apolloSheet(isPresented: $showVoiceCloning) {
+            PocketVoiceCloningScreen(onDismiss: { showVoiceCloning = false })
                 .environmentObject(settings)
         }
         .apolloSheet(isPresented: $showAbout) {

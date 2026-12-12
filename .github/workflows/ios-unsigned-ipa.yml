@@ -45,6 +45,9 @@ jobs:
             echo "EXTRA_CONDITIONS=LLMHUB_IOS26_SDK" >> "$GITHUB_ENV"
           fi
 
+      - name: Fetch ONNX Runtime for Pocket TTS
+        run: ios/LLMHub/LocalPackages/pocket-tts/fetch-onnxruntime.sh
+
       - name: Create local xcconfig files from templates
         working-directory: ios/LLMHub
         run: |

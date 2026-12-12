@@ -803,3 +803,33 @@
 "lang_spanish_latin_america" = "ספרדית (אמריקה הלטינית)";
 "premium_benefits_title" = "הטבות Premium";
 "premium_benefits_subtitle" = "כל מה שה-Premium שלך פותח";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "שכפול קול (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "שכפלו את הקול שלכם במכשיר הזה (אנגלית)";
+"pocket_tts_active_voice" = "קול משוכפל: %@";
+"pocket_tts_intro" = "Pocket TTS מקריא טקסט באנגלית בקול ששוכפל מ־3 עד 30 שניות של דיבור. הכול רץ על ה־iPhone הזה ושום שמע לא מועלה. שפות אחרות ממשיכות להשתמש בקול של iOS.";
+"pocket_tts_model_section" = "מודל";
+"pocket_tts_model_name" = "Pocket TTS (אנגלית, ONNX)";
+"pocket_tts_download" = "הורדה (%@)";
+"pocket_tts_downloading" = "מוריד %d%%";
+"pocket_tts_model_ready" = "מותקן";
+"pocket_tts_delete_model" = "מחיקת המודל";
+"pocket_tts_download_failed" = "ההורדה נכשלה. בדקו את החיבור ונסו שוב.";
+"pocket_tts_model_missing" = "הורידו קודם את מודל Pocket TTS.";
+"pocket_tts_voices_section" = "קולות";
+"pocket_tts_system_voice" = "קול המערכת של iOS";
+"pocket_tts_no_voices" = "עדיין אין קולות משוכפלים.";
+"pocket_tts_record" = "הקלטת קול";
+"pocket_tts_import" = "ייבוא קובץ שמע";
+"pocket_tts_recording_hint" = "הקריאו בקול טקסט כלשהו באנגלית, בבירור ובמקום שקט. הקליטו לפחות 3 שניות; ההקלטה נעצרת אחרי 30 שניות.";
+"pocket_tts_stop_and_clone" = "עצירה ושכפול";
+"pocket_tts_cloning" = "משכפל את הקול…";
+"pocket_tts_preview" = "השמעת דוגמה";
+"pocket_tts_rename" = "שינוי שם";
+"pocket_tts_voice_name" = "שם הקול";
+"pocket_tts_voice_default_name" = "הקול שלי %d";
+"pocket_tts_error_short" = "ההקלטה קצרה מדי. השתמשו בלפחות 3 שניות של דיבור.";
+"pocket_tts_error_silent" = "לא נמצא דיבור בהקלטה.";
+"pocket_tts_error_unreadable" = "לא ניתן לקרוא את קובץ השמע הזה.";
+"pocket_tts_mic_denied" = "אפשרו גישה למיקרופון בהגדרות של iOS כדי להקליט את הקול שלכם.";

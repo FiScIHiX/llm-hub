@@ -778,3 +778,33 @@
 "lang_spanish_latin_america" = "ესპანური (ლათინური ამერიკა)";
 "premium_benefits_title" = "Premium-ის უპირატესობები";
 "premium_benefits_subtitle" = "ყველაფერი, რასაც შენი Premium ხსნის";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "ხმის კლონირება (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "დააკლონირეთ საკუთარი ხმა ამ მოწყობილობაზე (ინგლისური)";
+"pocket_tts_active_voice" = "დაკლონირებული ხმა: %@";
+"pocket_tts_intro" = "Pocket TTS ინგლისურ ტექსტს კითხულობს ხმით, რომელიც 3-დან 30 წამამდე მეტყველებიდან არის დაკლონირებული. ყველაფერი ამ iPhone-ზე მუშაობს და არანაირი აუდიო არ იტვირთება. სხვა ენები კვლავ iOS-ის ხმას იყენებენ.";
+"pocket_tts_model_section" = "მოდელი";
+"pocket_tts_model_name" = "Pocket TTS (ინგლისური, ONNX)";
+"pocket_tts_download" = "ჩამოტვირთვა (%@)";
+"pocket_tts_downloading" = "მიმდინარეობს ჩამოტვირთვა %d%%";
+"pocket_tts_model_ready" = "დაინსტალირებულია";
+"pocket_tts_delete_model" = "მოდელის წაშლა";
+"pocket_tts_download_failed" = "ჩამოტვირთვა ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.";
+"pocket_tts_model_missing" = "ჯერ ჩამოტვირთეთ Pocket TTS მოდელი.";
+"pocket_tts_voices_section" = "ხმები";
+"pocket_tts_system_voice" = "iOS-ის სისტემური ხმა";
+"pocket_tts_no_voices" = "დაკლონირებული ხმები ჯერ არ არის.";
+"pocket_tts_record" = "ხმის ჩაწერა";
+"pocket_tts_import" = "აუდიოფაილის იმპორტი";
+"pocket_tts_recording_hint" = "ხმამაღლა წაიკითხეთ ნებისმიერი ინგლისური ტექსტი, გარკვევით და მშვიდ ადგილას. ჩაწერეთ მინიმუმ 3 წამი; ჩაწერა 30 წამის შემდეგ ჩერდება.";
+"pocket_tts_stop_and_clone" = "შეჩერება და კლონირება";
+"pocket_tts_cloning" = "მიმდინარეობს ხმის კლონირება…";
+"pocket_tts_preview" = "ნიმუშის მოსმენა";
+"pocket_tts_rename" = "სახელის შეცვლა";
+"pocket_tts_voice_name" = "ხმის სახელი";
+"pocket_tts_voice_default_name" = "ჩემი ხმა %d";
+"pocket_tts_error_short" = "ჩანაწერი ძალიან მოკლეა. გამოიყენეთ მინიმუმ 3 წამი მეტყველება.";
+"pocket_tts_error_silent" = "ჩანაწერში მეტყველება ვერ მოიძებნა.";
+"pocket_tts_error_unreadable" = "ამ აუდიოფაილის წაკითხვა შეუძლებელია.";
+"pocket_tts_mic_denied" = "ხმის ჩასაწერად iOS-ის პარამეტრებში დაუშვით მიკროფონზე წვდომა.";

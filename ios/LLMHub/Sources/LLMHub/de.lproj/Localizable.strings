@@ -801,3 +801,33 @@
 "lang_spanish_latin_america" = "Spanisch (Lateinamerika)";
 "premium_benefits_title" = "Premium-Vorteile";
 "premium_benefits_subtitle" = "Alles, was dein Premium freischaltet";
+
+/* Voice cloning (Pocket TTS) */
+"pocket_tts_title" = "Stimme klonen (Pocket TTS)";
+"pocket_tts_settings_subtitle" = "Eigene Stimme auf diesem Gerät klonen (Englisch)";
+"pocket_tts_active_voice" = "Geklonte Stimme: %@";
+"pocket_tts_intro" = "Pocket TTS liest englische Texte mit einer Stimme vor, die aus 3 bis 30 Sekunden Sprache geklont wird. Alles läuft auf diesem iPhone, es wird kein Audio hochgeladen. Andere Sprachen nutzen weiter die iOS-Stimme.";
+"pocket_tts_model_section" = "Modell";
+"pocket_tts_model_name" = "Pocket TTS (Englisch, ONNX)";
+"pocket_tts_download" = "Herunterladen (%@)";
+"pocket_tts_downloading" = "Wird geladen: %d %%";
+"pocket_tts_model_ready" = "Installiert";
+"pocket_tts_delete_model" = "Modell löschen";
+"pocket_tts_download_failed" = "Der Download ist fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut.";
+"pocket_tts_model_missing" = "Lade zuerst das Pocket-TTS-Modell herunter.";
+"pocket_tts_voices_section" = "Stimmen";
+"pocket_tts_system_voice" = "iOS-Systemstimme";
+"pocket_tts_no_voices" = "Noch keine geklonten Stimmen.";
+"pocket_tts_record" = "Stimme aufnehmen";
+"pocket_tts_import" = "Audiodatei importieren";
+"pocket_tts_recording_hint" = "Lies einen beliebigen englischen Text deutlich und an einem ruhigen Ort vor. Nimm mindestens 3 Sekunden auf; nach 30 Sekunden stoppt die Aufnahme.";
+"pocket_tts_stop_and_clone" = "Stoppen und klonen";
+"pocket_tts_cloning" = "Stimme wird geklont…";
+"pocket_tts_preview" = "Hörprobe abspielen";
+"pocket_tts_rename" = "Umbenennen";
+"pocket_tts_voice_name" = "Name der Stimme";
+"pocket_tts_voice_default_name" = "Meine Stimme %d";
+"pocket_tts_error_short" = "Die Aufnahme ist zu kurz. Verwende mindestens 3 Sekunden Sprache.";
+"pocket_tts_error_silent" = "In der Aufnahme wurde keine Sprache gefunden.";
+"pocket_tts_error_unreadable" = "Diese Audiodatei kann nicht gelesen werden.";
+"pocket_tts_mic_denied" = "Erlaube den Mikrofonzugriff in den iOS-Einstellungen, um deine Stimme aufzunehmen.";
