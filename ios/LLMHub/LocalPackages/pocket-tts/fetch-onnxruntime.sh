@@ -6,7 +6,13 @@ cd "$(dirname "$0")"
 VERSION=1.24.1
 [ -d onnxruntime.xcframework ] && [ -f Sources/PocketTTSCore/ort/onnxruntime_cxx_api.h ] && exit 0
 TMP=$(mktemp -d)
-curl -fSL --retry 3 -o "$TMP/ort.zip" "https://download.onnxruntime.ai/pod-archive-onnxruntime-c-$VERSION.zip"
+# The same archive is published on the ONNX Runtime download host and its Azure storage origin.
+OK=""
+for BASE in https://download.onnxruntime.ai https://onnxruntimepackages.z14.web.core.windows.net; do
+  if curl -fSL --retry 3 -o "$TMP/ort.zip" "$BASE/pod-archive-onnxruntime-c-$VERSION.zip"; then OK=1; break; fi
+  echo "Download from $BASE failed"
+done
+[ -n "$OK" ] || { echo "Could not download ONNX Runtime $VERSION"; exit 1; }
 unzip -q "$TMP/ort.zip" -d "$TMP/ort"
 find "$TMP/ort" -maxdepth 4 | head -50
 XCF=$(find "$TMP/ort" -type d -name 'onnxruntime.xcframework' | head -1)
