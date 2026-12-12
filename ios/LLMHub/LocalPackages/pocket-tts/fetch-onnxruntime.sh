@@ -6,12 +6,19 @@ cd "$(dirname "$0")"
 VERSION=1.24.1
 [ -d onnxruntime.xcframework ] && [ -f Sources/PocketTTSCore/ort/onnxruntime_cxx_api.h ] && exit 0
 TMP=$(mktemp -d)
-curl -fsSL --retry 3 -o "$TMP/ort.zip" "https://download.onnxruntime.ai/pod-archive-onnxruntime-c-$VERSION.zip"
+curl -fSL --retry 3 -o "$TMP/ort.zip" "https://download.onnxruntime.ai/pod-archive-onnxruntime-c-$VERSION.zip"
 unzip -q "$TMP/ort.zip" -d "$TMP/ort"
+find "$TMP/ort" -maxdepth 4 | head -50
+XCF=$(find "$TMP/ort" -type d -name 'onnxruntime.xcframework' | head -1)
+HDR=$(find "$TMP/ort" -name 'onnxruntime_cxx_api.h' -not -path '*/onnxruntime.xcframework/*' | head -1)
+[ -n "$HDR" ] || HDR=$(find "$TMP/ort" -name 'onnxruntime_cxx_api.h' | head -1)
+[ -n "$XCF" ] && [ -n "$HDR" ] || { echo "Unexpected archive layout"; exit 1; }
 rm -rf onnxruntime.xcframework
-cp -R "$TMP/ort/onnxruntime.xcframework" .
+cp -R "$XCF" .
 mkdir -p Sources/PocketTTSCore/ort
-cp "$TMP"/ort/Headers/*.h Sources/PocketTTSCore/ort/
-cp "$TMP/ort/LICENSE" LICENSE-onnxruntime
+cp "$(dirname "$HDR")"/*.h Sources/PocketTTSCore/ort/
+LIC=$(find "$TMP/ort" -maxdepth 2 -name LICENSE | head -1)
+[ -n "$LIC" ] && cp "$LIC" LICENSE-onnxruntime
 rm -rf "$TMP"
+ls Sources/PocketTTSCore/ort
 echo "ONNX Runtime $VERSION ready"

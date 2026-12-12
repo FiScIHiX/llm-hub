@@ -46,7 +46,8 @@ jobs:
           fi
 
       - name: Fetch ONNX Runtime for Pocket TTS
-        run: ios/LLMHub/LocalPackages/pocket-tts/fetch-onnxruntime.sh
+        run: ios/LLMHub/LocalPackages/pocket-tts/fetch-onnxruntime.sh 2>&1 | tee "$RUNNER_TEMP/resolve.log"; exit ${PIPESTATUS[0]}
+        shell: bash
 
       - name: Create local xcconfig files from templates
         working-directory: ios/LLMHub
@@ -62,7 +63,7 @@ jobs:
       - name: Resolve Swift packages (newest Xcode first, retry on Xcode crash)
         working-directory: ios/LLMHub
         run: |
-          : > "$RUNNER_TEMP/resolve.log"
+          echo "=== resolve packages" >> "$RUNNER_TEMP/resolve.log"
           for XC in $(ls -d /Applications/Xcode_2[7-9]*.app /Applications/Xcode_26.*.app 2>/dev/null | sort -V -r); do
             for try in 1 2 3; do
               echo "=== $XC, attempt $try" | tee -a "$RUNNER_TEMP/resolve.log"
