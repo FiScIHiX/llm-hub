@@ -47,9 +47,9 @@
 // so the app links a single SentencePiece copy.
 extern "C" {
 typedef struct { int id; char* piece; char* surface; } llmhub_sentence_piece_t;
-void* sentencepiece_load(const char* const model);
-llmhub_sentence_piece_t* sentencepiece_encode(void* const sentencepiece, const char* const line, int* const size);
-void sentencepiece_free(void* sentencepiece);
+__attribute__((visibility("default"))) void* sentencepiece_load(const char* const model);
+__attribute__((visibility("default"))) llmhub_sentence_piece_t* sentencepiece_encode(void* const sentencepiece, const char* const line, int* const size);
+__attribute__((visibility("default"))) void sentencepiece_free(void* sentencepiece);
 }
 
 #define DR_WAV_IMPLEMENTATION
