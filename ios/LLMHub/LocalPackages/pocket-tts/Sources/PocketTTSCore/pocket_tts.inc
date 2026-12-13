@@ -317,8 +317,29 @@ static int count_words(const std::string& text) {
 
 // Prepare text for synthesis and compute frames_after_eos.
 // Returns {prepared_text, eos_extra_frames}.
-static std::pair<std::string, int> prepare_text(const std::string& raw, int cfg_eos_extra) {
+// LLM Hub: options of the multilingual bundles (onnx/<language>/bundle.json).
+struct BundleText {
+    bool remove_semicolons = false;
+    bool pad_short_inputs = true;
+    bool clean_punctuation = false;  // replace_characters of the non-English configs
+};
+
+static void llmhub_replace_all(std::string& s, const std::string& from, const std::string& to) {
+    size_t pos = 0;
+    while ((pos = s.find(from, pos)) != std::string::npos) { s.replace(pos, from.size(), to); pos += to.size(); }
+}
+
+static std::pair<std::string, int> prepare_text(const std::string& raw, int cfg_eos_extra, const BundleText& bundle = BundleText()) {
     std::string text = raw;
+    if (bundle.clean_punctuation) {
+        // Characters absent from the training data (pocket_tts/config/<language>.yaml).
+        for (const char* gone : {"\xe2\x80\x9e", "\xc2\xab", "\xc2\xbb", "(", ")", "[", "]"}) llmhub_replace_all(text, gone, "");
+        llmhub_replace_all(text, "\xe2\x80\x99", "'");
+        llmhub_replace_all(text, "\xe2\x80\x98", "'");
+        llmhub_replace_all(text, "\xe2\x80\x93", ",");
+        llmhub_replace_all(text, "\xe2\x80\x94", ",");
+    }
+    if (bundle.remove_semicolons) llmhub_replace_all(text, ";", ",");
     
     // Strip characters the model can't speak
     std::string cleaned;
@@ -367,7 +388,7 @@ static std::pair<std::string, int> prepare_text(const std::string& raw, int cfg_
         text += '.';
     
     // Pad short text — model doesn't perform well with very few tokens
-    if (nwords < 5)
+    if (nwords < 5 && bundle.pad_short_inputs)
         text = "        " + text;  // 8 spaces, matching Python
     
     return {text, eos_extra};
@@ -1418,6 +1439,7 @@ public:
     explicit PocketTTS(const Config& cfg = {}) : cfg_(cfg) {
         rng::seed(uint64_t(std::chrono::high_resolution_clock::now().time_since_epoch().count()));
         tok_ = std::make_unique<Tokenizer>(cfg_.tokenizer_path);
+        load_bundle();
         
         // Thread budget: --threads sets the total. During pipelined streaming,
         // the AR generator and Mimi decoder run simultaneously, so we split the
@@ -1676,6 +1698,45 @@ private:
         return cfg_.voices_dir + "/" + p;
     }
     
+    // LLM Hub: multilingual bundle metadata (absent for the original English layout).
+    BundleText bundle_text_;
+    std::vector<float> bos_before_voice_;  // [1, 1, 1024], prepended to voice embeddings
+
+    void load_bundle() {
+        std::ifstream f(cfg_.models_dir + "/bundle.json");
+        if (!f.good()) return;
+        std::string json((std::istreambuf_iterator<char>(f)), std::istreambuf_iterator<char>());
+        auto flag = [&](const std::string& key, bool fallback) {
+            size_t k = json.find("\"" + key + "\"");
+            if (k == std::string::npos) return fallback;
+            size_t v = json.find_first_not_of(" \t\r\n:", k + key.size() + 2);
+            if (v == std::string::npos) return fallback;
+            if (json.compare(v, 4, "true") == 0) return true;
+            if (json.compare(v, 5, "false") == 0) return false;
+            return fallback;
+        };
+        bundle_text_.remove_semicolons = flag("remove_semicolons", false);
+        bundle_text_.pad_short_inputs = flag("pad_with_spaces_for_short_inputs", false);
+        size_t lang = json.find("\"language\"");
+        if (lang != std::string::npos) {
+            size_t open = json.find('"', json.find(':', lang));
+            size_t close = open == std::string::npos ? open : json.find('"', open + 1);
+            std::string language = close == std::string::npos ? "" : json.substr(open + 1, close - open - 1);
+            bundle_text_.clean_punctuation = !language.empty() && language.rfind("english", 0) != 0;
+        }
+        if (flag("insert_bos_before_voice", false)) {
+            std::ifstream npy(cfg_.models_dir + "/bos_before_voice.npy", std::ios::binary);
+            std::string data((std::istreambuf_iterator<char>(npy)), std::istreambuf_iterator<char>());
+            if (data.size() < 10 || data.compare(0, 6, "\x93NUMPY") != 0) throw std::runtime_error("Invalid bos_before_voice.npy");
+            size_t header = data[6] == 1 ? 10 + (uint8_t(data[8]) | (uint8_t(data[9]) << 8))
+                                         : 12 + (uint8_t(data[8]) | (uint8_t(data[9]) << 8) | (uint8_t(data[10]) << 16) | (uint32_t(uint8_t(data[11])) << 24));
+            if (data.find("'<f4'") == std::string::npos || data.size() != header + 1024 * sizeof(float))
+                throw std::runtime_error("Unexpected bos_before_voice.npy layout");
+            bos_before_voice_.resize(1024);
+            memcpy(bos_before_voice_.data(), data.data() + header, 1024 * sizeof(float));
+        }
+    }
+
     const Tensor& get_voice(const std::string& p) {
         voice_kv_path_ = p;
         auto it = vcache_.find(p);
@@ -1772,7 +1833,14 @@ private:
             
             {
                 auto _ = g_prof.time("voice_conditioning_pass");
-                cond_pass(v.ptr(), v.numel(), v.shape);
+                if (!tts.bos_before_voice_.empty() && v.shape.size() == 3 && v.shape[2] == 1024) {
+                    std::vector<float> joined(tts.bos_before_voice_);
+                    joined.insert(joined.end(), v.data.begin(), v.data.end());
+                    std::vector<int64_t> sh = {1, v.shape[1] + 1, 1024};
+                    cond_pass(joined.data(), joined.size(), sh);
+                } else {
+                    cond_pass(v.ptr(), v.numel(), v.shape);
+                }
             }
             
             if (out_voice_snap) *out_voice_snap = main_runner_.take_snapshot();
@@ -2027,7 +2095,7 @@ void PocketTTS::stream(const std::string& text, const Tensor& voice, StreamCallb
     if (sentences.empty()) sentences.push_back(text);
     
     for (size_t si = 0; si < sentences.size(); ++si) {
-        auto [prepared, eos_extra] = prepare_text(sentences[si], cfg_.eos_extra_frames);
+        auto [prepared, eos_extra] = prepare_text(sentences[si], cfg_.eos_extra_frames, bundle_text_);
         if (prepared.empty()) continue;
         auto gen = make_gen(voice, tokenize(prepared), max_frames, eos_extra);
         dec_runner_->reset_state();  // zero existing buffers, no reallocation

@@ -288,10 +288,10 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
         currentKey = key
         isSpeaking = true
 
-        if let voice = PocketTtsStore.shared.voiceForSpeech(cleaned) {
+        if let pocket = PocketTtsStore.shared.voiceForSpeech(cleaned) {
             activeUtterancesCount = 0
             activatePlaybackSession()
-            enqueuePocket(cleaned, voice: voice)
+            enqueuePocket(cleaned, voice: pocket.voice, language: pocket.language)
             return
         }
         activeUtterancesCount = 1
@@ -341,8 +341,8 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
             guard !sentence.isEmpty else { continue }
             let cleaned = sanitize(sentence)
             guard !cleaned.isEmpty else { continue }
-            if let voice = PocketTtsStore.shared.voiceForSpeech(cleaned) {
-                enqueuePocket(cleaned, voice: voice)
+            if let pocket = PocketTtsStore.shared.voiceForSpeech(cleaned) {
+                enqueuePocket(cleaned, voice: pocket.voice, language: pocket.language)
                 continue
             }
             let utterance = AVSpeechUtterance(string: cleaned)
@@ -362,8 +362,8 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
         guard !remaining.isEmpty else { return }
         let cleaned = sanitize(remaining)
         guard !cleaned.isEmpty else { return }
-        if let voice = PocketTtsStore.shared.voiceForSpeech(cleaned) {
-            enqueuePocket(cleaned, voice: voice)
+        if let pocket = PocketTtsStore.shared.voiceForSpeech(cleaned) {
+            enqueuePocket(cleaned, voice: pocket.voice, language: pocket.language)
             return
         }
         let utterance = AVSpeechUtterance(string: cleaned)
@@ -401,10 +401,10 @@ final class OnDeviceTtsManager: NSObject, ObservableObject, AVSpeechSynthesizerD
     }
 
     /// Speaks one sentence in the selected cloned voice; counts as one utterance like AVSpeech.
-    private func enqueuePocket(_ text: String, voice: PocketVoice) {
+    private func enqueuePocket(_ text: String, voice: PocketVoice, language: PocketTtsLanguage) {
         activeUtterancesCount += 1
         let token = pocketToken
-        pocketPlayer.enqueue(text, voicePath: voice.audioURL.path) { [weak self] in
+        pocketPlayer.enqueue(text, voicePath: voice.audioURL.path, language: language) { [weak self] in
             Task { @MainActor in
                 guard let self, self.pocketToken == token else { return }
                 self.activeUtterancesCount -= 1

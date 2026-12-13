@@ -820,9 +820,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Clonare voce (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Clonează-ți propria voce pe acest dispozitiv (engleză)";
+"pocket_tts_settings_subtitle" = "Clonează-ți propria voce pe acest dispozitiv (engleză, germană)";
 "pocket_tts_active_voice" = "Voce clonată: %@";
-"pocket_tts_intro" = "Pocket TTS citește textele în engleză cu o voce clonată din 3 până la 30 de secunde de vorbire. Totul rulează pe acest iPhone și niciun sunet nu este încărcat. Celelalte limbi folosesc în continuare vocea iOS.";
+"pocket_tts_intro" = "Pocket TTS citește textele în engleză și germană cu o voce clonată din 3 până la 30 de secunde de vorbire. Descarcă modelul pentru fiecare limbă dorită. Totul rulează pe acest iPhone și niciun sunet nu este încărcat. Celelalte limbi folosesc în continuare vocea iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (germană, ONNX)";
 "pocket_tts_model_section" = "Model";
 "pocket_tts_model_name" = "Pocket TTS (engleză, ONNX)";
 "pocket_tts_download" = "Descarcă (%@)";
@@ -836,7 +837,7 @@
 "pocket_tts_no_voices" = "Încă nu există voci clonate.";
 "pocket_tts_record" = "Înregistrează vocea";
 "pocket_tts_import" = "Importă fișier audio";
-"pocket_tts_recording_hint" = "Citește cu voce tare orice text în engleză, clar și într-un loc liniștit. Înregistrează cel puțin 3 secunde; înregistrarea se oprește după 30 de secunde.";
+"pocket_tts_recording_hint" = "Citește cu voce tare orice text, clar și într-un loc liniștit. Înregistrează cel puțin 3 secunde; înregistrarea se oprește după 30 de secunde.";
 "pocket_tts_stop_and_clone" = "Oprește și clonează";
 "pocket_tts_cloning" = "Se clonează vocea…";
 "pocket_tts_preview" = "Redă o mostră";

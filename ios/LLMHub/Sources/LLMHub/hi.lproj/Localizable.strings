@@ -811,9 +811,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "आवाज़ क्लोनिंग (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "इस डिवाइस पर अपनी आवाज़ क्लोन करें (अंग्रेज़ी)";
+"pocket_tts_settings_subtitle" = "इस डिवाइस पर अपनी आवाज़ क्लोन करें (अंग्रेज़ी, जर्मन)";
 "pocket_tts_active_voice" = "क्लोन की गई आवाज़: %@";
-"pocket_tts_intro" = "Pocket TTS अंग्रेज़ी टेक्स्ट को 3 से 30 सेकंड की बोली से क्लोन की गई आवाज़ में पढ़ता है। सब कुछ इसी iPhone पर चलता है और कोई ऑडियो अपलोड नहीं होता। बाकी भाषाओं के लिए iOS की आवाज़ ही रहती है।";
+"pocket_tts_intro" = "Pocket TTS अंग्रेज़ी और जर्मन टेक्स्ट को 3 से 30 सेकंड की बोली से क्लोन की गई आवाज़ में पढ़ता है। जिस भी भाषा की ज़रूरत हो, उसका मॉडल डाउनलोड करें। सब कुछ इसी iPhone पर चलता है और कोई ऑडियो अपलोड नहीं होता। बाकी भाषाओं के लिए iOS की आवाज़ ही रहती है।";
+"pocket_tts_model_name_de" = "Pocket TTS (जर्मन, ONNX)";
 "pocket_tts_model_section" = "मॉडल";
 "pocket_tts_model_name" = "Pocket TTS (अंग्रेज़ी, ONNX)";
 "pocket_tts_download" = "डाउनलोड करें (%@)";
@@ -827,7 +828,7 @@
 "pocket_tts_no_voices" = "अभी कोई क्लोन की गई आवाज़ नहीं है।";
 "pocket_tts_record" = "आवाज़ रिकॉर्ड करें";
 "pocket_tts_import" = "ऑडियो फ़ाइल इम्पोर्ट करें";
-"pocket_tts_recording_hint" = "कोई भी अंग्रेज़ी टेक्स्ट साफ़-साफ़ और शांत जगह पर ज़ोर से पढ़ें। कम से कम 3 सेकंड रिकॉर्ड करें; 30 सेकंड के बाद रिकॉर्डिंग रुक जाती है।";
+"pocket_tts_recording_hint" = "कोई भी टेक्स्ट साफ़-साफ़ और शांत जगह पर ज़ोर से पढ़ें। कम से कम 3 सेकंड रिकॉर्ड करें; 30 सेकंड के बाद रिकॉर्डिंग रुक जाती है।";
 "pocket_tts_stop_and_clone" = "रोकें और क्लोन करें";
 "pocket_tts_cloning" = "आवाज़ क्लोन हो रही है…";
 "pocket_tts_preview" = "नमूना चलाएँ";

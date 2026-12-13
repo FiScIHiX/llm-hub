@@ -805,9 +805,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Clonazione vocale (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Clona la tua voce su questo dispositivo (inglese)";
+"pocket_tts_settings_subtitle" = "Clona la tua voce su questo dispositivo (inglese, tedesco)";
 "pocket_tts_active_voice" = "Voce clonata: %@";
-"pocket_tts_intro" = "Pocket TTS legge testi in inglese con una voce clonata da 3 a 30 secondi di parlato. Tutto funziona su questo iPhone e nessun audio viene caricato. Le altre lingue continuano a usare la voce di iOS.";
+"pocket_tts_intro" = "Pocket TTS legge testi in inglese e tedesco con una voce clonata da 3 a 30 secondi di parlato. Scarica il modello di ogni lingua che ti serve. Tutto funziona su questo iPhone e nessun audio viene caricato. Le altre lingue continuano a usare la voce di iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (tedesco, ONNX)";
 "pocket_tts_model_section" = "Modello";
 "pocket_tts_model_name" = "Pocket TTS (inglese, ONNX)";
 "pocket_tts_download" = "Scarica (%@)";
@@ -821,7 +822,7 @@
 "pocket_tts_no_voices" = "Ancora nessuna voce clonata.";
 "pocket_tts_record" = "Registra voce";
 "pocket_tts_import" = "Importa file audio";
-"pocket_tts_recording_hint" = "Leggi ad alta voce un testo in inglese, in modo chiaro e in un luogo silenzioso. Registra almeno 3 secondi; la registrazione si ferma dopo 30 secondi.";
+"pocket_tts_recording_hint" = "Leggi ad alta voce un testo qualsiasi, in modo chiaro e in un luogo silenzioso. Registra almeno 3 secondi; la registrazione si ferma dopo 30 secondi.";
 "pocket_tts_stop_and_clone" = "Ferma e clona";
 "pocket_tts_cloning" = "Clonazione della voce…";
 "pocket_tts_preview" = "Ascolta un esempio";

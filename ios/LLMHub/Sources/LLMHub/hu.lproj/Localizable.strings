@@ -820,9 +820,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Hangklónozás (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Saját hang klónozása ezen az eszközön (angol)";
+"pocket_tts_settings_subtitle" = "Saját hang klónozása ezen az eszközön (angol, német)";
 "pocket_tts_active_voice" = "Klónozott hang: %@";
-"pocket_tts_intro" = "A Pocket TTS az angol szöveget 3-30 másodpercnyi beszédből klónozott hangon olvassa fel. Minden ezen az iPhone-on fut, és semmilyen hang nem kerül feltöltésre. A többi nyelv továbbra is az iOS-hangot használja.";
+"pocket_tts_intro" = "A Pocket TTS az angol és német szöveget 3-30 másodpercnyi beszédből klónozott hangon olvassa fel. Töltsd le a modellt minden kívánt nyelvhez. Minden ezen az iPhone-on fut, és semmilyen hang nem kerül feltöltésre. A többi nyelv továbbra is az iOS-hangot használja.";
+"pocket_tts_model_name_de" = "Pocket TTS (német, ONNX)";
 "pocket_tts_model_section" = "Modell";
 "pocket_tts_model_name" = "Pocket TTS (angol, ONNX)";
 "pocket_tts_download" = "Letöltés (%@)";
@@ -836,7 +837,7 @@
 "pocket_tts_no_voices" = "Még nincs klónozott hang.";
 "pocket_tts_record" = "Hang felvétele";
 "pocket_tts_import" = "Hangfájl importálása";
-"pocket_tts_recording_hint" = "Olvass fel hangosan bármilyen angol szöveget, érthetően és csendes helyen. Legalább 3 másodpercet rögzíts; a felvétel 30 másodperc után leáll.";
+"pocket_tts_recording_hint" = "Olvass fel hangosan bármilyen szöveget, érthetően és csendes helyen. Legalább 3 másodpercet rögzíts; a felvétel 30 másodperc után leáll.";
 "pocket_tts_stop_and_clone" = "Leállítás és klónozás";
 "pocket_tts_cloning" = "Hang klónozása…";
 "pocket_tts_preview" = "Minta lejátszása";

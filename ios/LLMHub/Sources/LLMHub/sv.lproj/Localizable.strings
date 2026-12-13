@@ -820,9 +820,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Röstkloning (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Klona din egen röst på enheten (engelska)";
+"pocket_tts_settings_subtitle" = "Klona din egen röst på enheten (engelska, tyska)";
 "pocket_tts_active_voice" = "Klonad röst: %@";
-"pocket_tts_intro" = "Pocket TTS läser engelsk text med en röst som klonas från 3 till 30 sekunder tal. Allt körs på den här iPhonen och inget ljud laddas upp. Andra språk behåller iOS-rösten.";
+"pocket_tts_intro" = "Pocket TTS läser engelsk och tysk text med en röst som klonas från 3 till 30 sekunder tal. Ladda ned modellen för varje språk du vill använda. Allt körs på den här iPhonen och inget ljud laddas upp. Andra språk behåller iOS-rösten.";
+"pocket_tts_model_name_de" = "Pocket TTS (tyska, ONNX)";
 "pocket_tts_model_section" = "Modell";
 "pocket_tts_model_name" = "Pocket TTS (engelska, ONNX)";
 "pocket_tts_download" = "Ladda ned (%@)";
@@ -836,7 +837,7 @@
 "pocket_tts_no_voices" = "Inga klonade röster än.";
 "pocket_tts_record" = "Spela in röst";
 "pocket_tts_import" = "Importera ljudfil";
-"pocket_tts_recording_hint" = "Läs valfri engelsk text högt, tydligt och på en lugn plats. Spela in minst 3 sekunder; inspelningen stoppas efter 30 sekunder.";
+"pocket_tts_recording_hint" = "Läs valfri text högt, tydligt och på en lugn plats. Spela in minst 3 sekunder; inspelningen stoppas efter 30 sekunder.";
 "pocket_tts_stop_and_clone" = "Stoppa och klona";
 "pocket_tts_cloning" = "Klonar röst…";
 "pocket_tts_preview" = "Spela upp prov";

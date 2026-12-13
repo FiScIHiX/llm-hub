@@ -820,9 +820,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Pengklonan suara (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Klon suara anda sendiri pada peranti ini (Inggeris)";
+"pocket_tts_settings_subtitle" = "Klon suara anda sendiri pada peranti ini (Inggeris, Jerman)";
 "pocket_tts_active_voice" = "Suara klon: %@";
-"pocket_tts_intro" = "Pocket TTS membaca teks bahasa Inggeris dengan suara yang diklon daripada 3 hingga 30 saat pertuturan. Semuanya berjalan pada iPhone ini dan tiada audio dimuat naik. Bahasa lain kekal menggunakan suara iOS.";
+"pocket_tts_intro" = "Pocket TTS membaca teks bahasa Inggeris dan Jerman dengan suara yang diklon daripada 3 hingga 30 saat pertuturan. Muat turun model untuk setiap bahasa yang anda mahu. Semuanya berjalan pada iPhone ini dan tiada audio dimuat naik. Bahasa lain kekal menggunakan suara iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (Jerman, ONNX)";
 "pocket_tts_model_section" = "Model";
 "pocket_tts_model_name" = "Pocket TTS (Inggeris, ONNX)";
 "pocket_tts_download" = "Muat turun (%@)";
@@ -836,7 +837,7 @@
 "pocket_tts_no_voices" = "Belum ada suara klon.";
 "pocket_tts_record" = "Rakam suara";
 "pocket_tts_import" = "Import fail audio";
-"pocket_tts_recording_hint" = "Baca mana-mana teks bahasa Inggeris dengan jelas di tempat yang senyap. Rakam sekurang-kurangnya 3 saat; rakaman berhenti selepas 30 saat.";
+"pocket_tts_recording_hint" = "Baca mana-mana teks dengan jelas di tempat yang senyap. Rakam sekurang-kurangnya 3 saat; rakaman berhenti selepas 30 saat.";
 "pocket_tts_stop_and_clone" = "Henti dan klon";
 "pocket_tts_cloning" = "Mengklon suara…";
 "pocket_tts_preview" = "Main sampel";

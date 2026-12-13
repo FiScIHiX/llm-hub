@@ -806,9 +806,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "음성 복제 (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "이 기기에서 내 목소리 복제 (영어)";
+"pocket_tts_settings_subtitle" = "이 기기에서 내 목소리 복제 (영어, 독일어)";
 "pocket_tts_active_voice" = "복제된 음성: %@";
-"pocket_tts_intro" = "Pocket TTS는 3~30초 분량의 음성으로 복제한 목소리로 영어 텍스트를 읽어 줍니다. 모든 처리는 이 iPhone에서 이루어지며 오디오는 업로드되지 않습니다. 다른 언어는 계속 iOS 음성을 사용합니다.";
+"pocket_tts_intro" = "Pocket TTS는 3~30초 분량의 음성으로 복제한 목소리로 영어와 독일어 텍스트를 읽어 줍니다. 사용할 언어마다 모델을 다운로드하세요. 모든 처리는 이 iPhone에서 이루어지며 오디오는 업로드되지 않습니다. 다른 언어는 계속 iOS 음성을 사용합니다.";
+"pocket_tts_model_name_de" = "Pocket TTS (독일어, ONNX)";
 "pocket_tts_model_section" = "모델";
 "pocket_tts_model_name" = "Pocket TTS (영어, ONNX)";
 "pocket_tts_download" = "다운로드 (%@)";
@@ -822,7 +823,7 @@
 "pocket_tts_no_voices" = "아직 복제된 음성이 없습니다.";
 "pocket_tts_record" = "음성 녹음";
 "pocket_tts_import" = "오디오 파일 가져오기";
-"pocket_tts_recording_hint" = "조용한 곳에서 아무 영어 문장이나 또박또박 소리 내어 읽으세요. 3초 이상 녹음하세요. 녹음은 30초 후에 멈춥니다.";
+"pocket_tts_recording_hint" = "조용한 곳에서 아무 문장이나 또박또박 소리 내어 읽으세요. 3초 이상 녹음하세요. 녹음은 30초 후에 멈춥니다.";
 "pocket_tts_stop_and_clone" = "중지하고 복제";
 "pocket_tts_cloning" = "음성을 복제하는 중…";
 "pocket_tts_preview" = "샘플 재생";

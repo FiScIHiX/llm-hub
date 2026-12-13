@@ -806,9 +806,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "שכפול קול (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "שכפלו את הקול שלכם במכשיר הזה (אנגלית)";
+"pocket_tts_settings_subtitle" = "שכפלו את הקול שלכם במכשיר הזה (אנגלית, גרמנית)";
 "pocket_tts_active_voice" = "קול משוכפל: %@";
-"pocket_tts_intro" = "Pocket TTS מקריא טקסט באנגלית בקול ששוכפל מ־3 עד 30 שניות של דיבור. הכול רץ על ה־iPhone הזה ושום שמע לא מועלה. שפות אחרות ממשיכות להשתמש בקול של iOS.";
+"pocket_tts_intro" = "Pocket TTS מקריא טקסט באנגלית ובגרמנית בקול ששוכפל מ־3 עד 30 שניות של דיבור. הורידו את המודל לכל שפה שתרצו. הכול רץ על ה־iPhone הזה ושום שמע לא מועלה. שפות אחרות ממשיכות להשתמש בקול של iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (גרמנית, ONNX)";
 "pocket_tts_model_section" = "מודל";
 "pocket_tts_model_name" = "Pocket TTS (אנגלית, ONNX)";
 "pocket_tts_download" = "הורדה (%@)";
@@ -822,7 +823,7 @@
 "pocket_tts_no_voices" = "עדיין אין קולות משוכפלים.";
 "pocket_tts_record" = "הקלטת קול";
 "pocket_tts_import" = "ייבוא קובץ שמע";
-"pocket_tts_recording_hint" = "הקריאו בקול טקסט כלשהו באנגלית, בבירור ובמקום שקט. הקליטו לפחות 3 שניות; ההקלטה נעצרת אחרי 30 שניות.";
+"pocket_tts_recording_hint" = "הקריאו בקול טקסט כלשהו, בבירור ובמקום שקט. הקליטו לפחות 3 שניות; ההקלטה נעצרת אחרי 30 שניות.";
 "pocket_tts_stop_and_clone" = "עצירה ושכפול";
 "pocket_tts_cloning" = "משכפל את הקול…";
 "pocket_tts_preview" = "השמעת דוגמה";

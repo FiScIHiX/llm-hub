@@ -806,9 +806,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Nhân bản giọng nói (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Nhân bản giọng của bạn trên thiết bị này (tiếng Anh)";
+"pocket_tts_settings_subtitle" = "Nhân bản giọng của bạn trên thiết bị này (tiếng Anh, tiếng Đức)";
 "pocket_tts_active_voice" = "Giọng đã nhân bản: %@";
-"pocket_tts_intro" = "Pocket TTS đọc văn bản tiếng Anh bằng giọng được nhân bản từ 3 đến 30 giây lời nói. Mọi thứ chạy trên chiếc iPhone này và không có âm thanh nào được tải lên. Các ngôn ngữ khác vẫn dùng giọng iOS.";
+"pocket_tts_intro" = "Pocket TTS đọc văn bản tiếng Anh và tiếng Đức bằng giọng được nhân bản từ 3 đến 30 giây lời nói. Hãy tải mô hình cho từng ngôn ngữ bạn cần. Mọi thứ chạy trên chiếc iPhone này và không có âm thanh nào được tải lên. Các ngôn ngữ khác vẫn dùng giọng iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (tiếng Đức, ONNX)";
 "pocket_tts_model_section" = "Mô hình";
 "pocket_tts_model_name" = "Pocket TTS (tiếng Anh, ONNX)";
 "pocket_tts_download" = "Tải xuống (%@)";
@@ -822,7 +823,7 @@
 "pocket_tts_no_voices" = "Chưa có giọng nhân bản nào.";
 "pocket_tts_record" = "Ghi âm giọng nói";
 "pocket_tts_import" = "Nhập tệp âm thanh";
-"pocket_tts_recording_hint" = "Đọc to bất kỳ đoạn văn tiếng Anh nào, rõ ràng và ở nơi yên tĩnh. Ghi ít nhất 3 giây; quá trình ghi dừng sau 30 giây.";
+"pocket_tts_recording_hint" = "Đọc to bất kỳ đoạn văn nào, rõ ràng và ở nơi yên tĩnh. Ghi ít nhất 3 giây; quá trình ghi dừng sau 30 giây.";
 "pocket_tts_stop_and_clone" = "Dừng và nhân bản";
 "pocket_tts_cloning" = "Đang nhân bản giọng…";
 "pocket_tts_preview" = "Phát mẫu";

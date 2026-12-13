@@ -781,9 +781,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Klonování hlasu (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Naklonujte si vlastní hlas v tomto zařízení (angličtina)";
+"pocket_tts_settings_subtitle" = "Naklonujte si vlastní hlas v tomto zařízení (angličtina, němčina)";
 "pocket_tts_active_voice" = "Naklonovaný hlas: %@";
-"pocket_tts_intro" = "Pocket TTS čte anglický text hlasem naklonovaným ze 3 až 30 sekund řeči. Vše běží na tomto iPhonu a žádný zvuk se neodesílá. Ostatní jazyky dál používají hlas iOS.";
+"pocket_tts_intro" = "Pocket TTS čte anglický a německý text hlasem naklonovaným ze 3 až 30 sekund řeči. Stáhněte model pro každý jazyk, který chcete. Vše běží na tomto iPhonu a žádný zvuk se neodesílá. Ostatní jazyky dál používají hlas iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (němčina, ONNX)";
 "pocket_tts_model_section" = "Model";
 "pocket_tts_model_name" = "Pocket TTS (angličtina, ONNX)";
 "pocket_tts_download" = "Stáhnout (%@)";
@@ -797,7 +798,7 @@
 "pocket_tts_no_voices" = "Zatím žádné naklonované hlasy.";
 "pocket_tts_record" = "Nahrát hlas";
 "pocket_tts_import" = "Importovat zvukový soubor";
-"pocket_tts_recording_hint" = "Přečtěte nahlas libovolný anglický text, zřetelně a v tichém prostředí. Nahrajte alespoň 3 sekundy; nahrávání se zastaví po 30 sekundách.";
+"pocket_tts_recording_hint" = "Přečtěte nahlas libovolný text, zřetelně a v tichém prostředí. Nahrajte alespoň 3 sekundy; nahrávání se zastaví po 30 sekundách.";
 "pocket_tts_stop_and_clone" = "Zastavit a naklonovat";
 "pocket_tts_cloning" = "Klonování hlasu…";
 "pocket_tts_preview" = "Přehrát ukázku";

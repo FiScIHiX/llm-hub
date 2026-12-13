@@ -820,9 +820,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Äänen kloonaus (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Kloonaa oma äänesi tällä laitteella (englanti)";
+"pocket_tts_settings_subtitle" = "Kloonaa oma äänesi tällä laitteella (englanti, saksa)";
 "pocket_tts_active_voice" = "Kloonattu ääni: %@";
-"pocket_tts_intro" = "Pocket TTS lukee englanninkielistä tekstiä äänellä, joka kloonataan 3-30 sekunnin puheesta. Kaikki toimii tällä iPhonella, eikä ääntä ladata minnekään. Muut kielet käyttävät edelleen iOS-ääntä.";
+"pocket_tts_intro" = "Pocket TTS lukee englannin- ja saksankielistä tekstiä äänellä, joka kloonataan 3-30 sekunnin puheesta. Lataa malli jokaiselle haluamallesi kielelle. Kaikki toimii tällä iPhonella, eikä ääntä ladata minnekään. Muut kielet käyttävät edelleen iOS-ääntä.";
+"pocket_tts_model_name_de" = "Pocket TTS (saksa, ONNX)";
 "pocket_tts_model_section" = "Malli";
 "pocket_tts_model_name" = "Pocket TTS (englanti, ONNX)";
 "pocket_tts_download" = "Lataa (%@)";
@@ -836,7 +837,7 @@
 "pocket_tts_no_voices" = "Ei vielä kloonattuja ääniä.";
 "pocket_tts_record" = "Nauhoita ääni";
 "pocket_tts_import" = "Tuo äänitiedosto";
-"pocket_tts_recording_hint" = "Lue mitä tahansa englanninkielistä tekstiä ääneen selkeästi ja hiljaisessa paikassa. Nauhoita vähintään 3 sekuntia; nauhoitus päättyy 30 sekunnin kohdalla.";
+"pocket_tts_recording_hint" = "Lue mitä tahansa tekstiä ääneen selkeästi ja hiljaisessa paikassa. Nauhoita vähintään 3 sekuntia; nauhoitus päättyy 30 sekunnin kohdalla.";
 "pocket_tts_stop_and_clone" = "Lopeta ja kloonaa";
 "pocket_tts_cloning" = "Ääntä kloonataan…";
 "pocket_tts_preview" = "Toista näyte";

@@ -16,9 +16,16 @@ struct PocketVoiceCloningScreen: View {
     @State private var renaming: PocketVoice?
     @State private var newName = ""
     @State private var errorMessage: String?
-    @State private var confirmDeleteModel = false
+    @State private var confirmDeleteModel: PocketTtsLanguage?
 
-    private static let previewText = "Hello! This is how my cloned voice sounds."
+    /// Preview in German when the app is German or only the German model is installed.
+    private var previewLanguage: PocketTtsLanguage {
+        let installed = store.installedLanguages
+        if installed.contains(.german) && (!installed.contains(.english) || settings.selectedLanguage == .german || (settings.selectedLanguage == .systemDefault && (Locale.preferredLanguages.first ?? "").hasPrefix("de"))) {
+            return .german
+        }
+        return installed.first ?? .english
+    }
 
     var body: some View {
         NavigationView {
@@ -33,12 +40,14 @@ struct PocketVoiceCloningScreen: View {
                     }
 
                     Section {
-                        modelRow.listRowBackground(Color.white.opacity(0.06))
+                        ForEach(PocketTtsLanguage.allCases) { language in
+                            modelRow(language).listRowBackground(Color.white.opacity(0.06))
+                        }
                     } header: {
                         SectionHeader(titleKey: "pocket_tts_model_section", icon: "shippingbox")
                     }
 
-                    if store.modelState == .installed {
+                    if !store.installedLanguages.isEmpty {
                         Section {
                             voiceRow(nil)
                             ForEach(store.voices) { voice in
@@ -117,30 +126,38 @@ struct PocketVoiceCloningScreen: View {
         } message: {
             Text(errorMessage ?? "")
         }
-        .confirmationDialog(settings.localized("pocket_tts_delete_model"), isPresented: $confirmDeleteModel, titleVisibility: .visible) {
-            Button(settings.localized("delete"), role: .destructive) { store.deleteModel() }
-            Button(settings.localized("cancel"), role: .cancel) {}
+        .confirmationDialog(settings.localized("pocket_tts_delete_model"),
+                            isPresented: Binding(get: { confirmDeleteModel != nil }, set: { if !$0 { confirmDeleteModel = nil } }),
+                            titleVisibility: .visible) {
+            Button(settings.localized("delete"), role: .destructive) {
+                if let language = confirmDeleteModel { store.deleteModel(language) }
+                confirmDeleteModel = nil
+            }
+            Button(settings.localized("cancel"), role: .cancel) { confirmDeleteModel = nil }
+        } message: {
+            Text(confirmDeleteModel.map { settings.localized($0.nameKey) } ?? "")
         }
     }
 
     @ViewBuilder
-    private var modelRow: some View {
+    private func modelRow(_ language: PocketTtsLanguage) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(settings.localized("pocket_tts_model_name")).font(.subheadline.weight(.semibold))
-            switch store.modelState {
+            Text(settings.localized(language.nameKey)).font(.subheadline.weight(.semibold))
+            switch store.state(of: language) {
             case .notInstalled, .failed:
-                if case .failed(let message) = store.modelState {
+                if case .failed(let message) = store.state(of: language) {
                     Text(message).font(.caption).foregroundColor(ApolloPalette.warning)
                 }
                 Button {
-                    store.downloadModel()
+                    store.downloadModel(language)
                 } label: {
                     Label(String(format: settings.localized("pocket_tts_download"),
-                                 ByteCountFormatter.string(fromByteCount: PocketTtsModel.totalBytes, countStyle: .file)),
+                                 ByteCountFormatter.string(fromByteCount: language.totalBytes, countStyle: .file)),
                           systemImage: "arrow.down.circle.fill")
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(ApolloPalette.accentSoft)
+                .disabled(store.isDownloading)
             case .downloading(let progress):
                 ProgressView(value: progress)
                 HStack {
@@ -154,7 +171,7 @@ struct PocketVoiceCloningScreen: View {
                     Label(settings.localized("pocket_tts_model_ready"), systemImage: "checkmark.circle.fill")
                         .font(.caption).foregroundColor(ApolloPalette.accentStrong)
                     Spacer()
-                    Button(settings.localized("pocket_tts_delete_model"), role: .destructive) { confirmDeleteModel = true }
+                    Button(settings.localized("pocket_tts_delete_model"), role: .destructive) { confirmDeleteModel = language }
                         .font(.caption)
                 }
             }
@@ -177,7 +194,7 @@ struct PocketVoiceCloningScreen: View {
                         tts.stop()
                     } else {
                         store.select(voice)
-                        tts.speak(Self.previewText, fallbackLanguage: .english, key: key)
+                        tts.speak(previewLanguage.previewText, fallbackLanguage: previewLanguage == .german ? .german : .english, key: key)
                     }
                 } label: {
                     Image(systemName: tts.isSpeaking(key: key) ? "stop.circle.fill" : "play.circle.fill")

@@ -806,9 +806,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Ses klonlama (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Kendi sesinizi bu cihazda klonlayın (İngilizce)";
+"pocket_tts_settings_subtitle" = "Kendi sesinizi bu cihazda klonlayın (İngilizce, Almanca)";
 "pocket_tts_active_voice" = "Klonlanan ses: %@";
-"pocket_tts_intro" = "Pocket TTS, İngilizce metinleri 3 ile 30 saniyelik konuşmadan klonlanan bir sesle okur. Her şey bu iPhone'da çalışır ve hiçbir ses yüklenmez. Diğer diller iOS sesini kullanmaya devam eder.";
+"pocket_tts_intro" = "Pocket TTS, İngilizce ve Almanca metinleri 3 ile 30 saniyelik konuşmadan klonlanan bir sesle okur. İstediğiniz her dil için modeli indirin. Her şey bu iPhone'da çalışır ve hiçbir ses yüklenmez. Diğer diller iOS sesini kullanmaya devam eder.";
+"pocket_tts_model_name_de" = "Pocket TTS (Almanca, ONNX)";
 "pocket_tts_model_section" = "Model";
 "pocket_tts_model_name" = "Pocket TTS (İngilizce, ONNX)";
 "pocket_tts_download" = "İndir (%@)";
@@ -822,7 +823,7 @@
 "pocket_tts_no_voices" = "Henüz klonlanmış ses yok.";
 "pocket_tts_record" = "Ses kaydet";
 "pocket_tts_import" = "Ses dosyası içe aktar";
-"pocket_tts_recording_hint" = "Herhangi bir İngilizce metni sessiz bir yerde net bir şekilde sesli okuyun. En az 3 saniye kaydedin; kayıt 30 saniye sonra durur.";
+"pocket_tts_recording_hint" = "Herhangi bir metni sessiz bir yerde net bir şekilde sesli okuyun. En az 3 saniye kaydedin; kayıt 30 saniye sonra durur.";
 "pocket_tts_stop_and_clone" = "Durdur ve klonla";
 "pocket_tts_cloning" = "Ses klonlanıyor…";
 "pocket_tts_preview" = "Örneği çal";

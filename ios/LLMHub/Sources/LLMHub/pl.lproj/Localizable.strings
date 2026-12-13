@@ -806,9 +806,10 @@
 
 /* Voice cloning (Pocket TTS) */
 "pocket_tts_title" = "Klonowanie głosu (Pocket TTS)";
-"pocket_tts_settings_subtitle" = "Sklonuj własny głos na tym urządzeniu (angielski)";
+"pocket_tts_settings_subtitle" = "Sklonuj własny głos na tym urządzeniu (angielski, niemiecki)";
 "pocket_tts_active_voice" = "Sklonowany głos: %@";
-"pocket_tts_intro" = "Pocket TTS czyta teksty po angielsku głosem sklonowanym z 3 do 30 sekund mowy. Wszystko działa na tym iPhonie i żadne nagranie nie jest wysyłane. Pozostałe języki nadal używają głosu iOS.";
+"pocket_tts_intro" = "Pocket TTS czyta teksty po angielsku i niemiecku głosem sklonowanym z 3 do 30 sekund mowy. Pobierz model dla każdego potrzebnego języka. Wszystko działa na tym iPhonie i żadne nagranie nie jest wysyłane. Pozostałe języki nadal używają głosu iOS.";
+"pocket_tts_model_name_de" = "Pocket TTS (niemiecki, ONNX)";
 "pocket_tts_model_section" = "Model";
 "pocket_tts_model_name" = "Pocket TTS (angielski, ONNX)";
 "pocket_tts_download" = "Pobierz (%@)";
@@ -822,7 +823,7 @@
 "pocket_tts_no_voices" = "Nie ma jeszcze sklonowanych głosów.";
 "pocket_tts_record" = "Nagraj głos";
 "pocket_tts_import" = "Importuj plik audio";
-"pocket_tts_recording_hint" = "Przeczytaj na głos dowolny angielski tekst, wyraźnie i w cichym miejscu. Nagraj co najmniej 3 sekundy; nagrywanie kończy się po 30 sekundach.";
+"pocket_tts_recording_hint" = "Przeczytaj na głos dowolny tekst, wyraźnie i w cichym miejscu. Nagraj co najmniej 3 sekundy; nagrywanie kończy się po 30 sekundach.";
 "pocket_tts_stop_and_clone" = "Zatrzymaj i sklonuj";
 "pocket_tts_cloning" = "Klonowanie głosu…";
 "pocket_tts_preview" = "Odtwórz próbkę";
