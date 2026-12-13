@@ -8072,6 +8072,7 @@ struct ImageGeneratorScreen: View {
             .environmentObject(settings)
         }
         .onChange(of: selectedImageItem) { _, item in
+            ApolloKeyWindow.restore()
             guard selectedModelSupportsImageToImage else {
                 selectedImageItem = nil
                 inputImage = nil
@@ -8319,6 +8320,7 @@ struct ImageGeneratorScreen: View {
                 .accessibilityIdentifier("image_prompt")
                 .screenshotAutocorrectionDisabled()
                 .focused($promptFocused)
+                .apolloFocusOnTap($promptFocused)
                 .frame(minHeight: 100)
                 .scrollContentBackground(.hidden)
                 .background(Color.white.opacity(0.02))

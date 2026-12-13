@@ -666,3 +666,28 @@ private struct ApolloSwipeBackEnabler: UIViewControllerRepresentable {
         }
     }
 }
+
+/// The system photo picker runs in another process. When it closes, iOS can leave none of the app's windows as the
+/// key window (seen on iPhone Duo): a text field then cannot become first responder and no keyboard appears.
+@MainActor
+enum ApolloKeyWindow {
+    static func restore() {
+        for case let scene as UIWindowScene in UIApplication.shared.connectedScenes where scene.activationState == .foregroundActive {
+            guard !scene.windows.contains(where: \.isKeyWindow),
+                  let window = scene.windows.first(where: { !$0.isHidden && $0.windowLevel == .normal }) else { continue }
+            NSLog("[LLMHub][Keyboard] No key window in the active scene; making the app window key again")
+            window.makeKey()
+        }
+    }
+}
+
+extension View {
+    /// Tapping the field makes the app window key again before focusing it, so the keyboard comes up even right
+    /// after the photo picker closed.
+    func apolloFocusOnTap(_ focus: FocusState<Bool>.Binding) -> some View {
+        simultaneousGesture(TapGesture().onEnded {
+            ApolloKeyWindow.restore()
+            if !focus.wrappedValue { focus.wrappedValue = true }
+        })
+    }
+}

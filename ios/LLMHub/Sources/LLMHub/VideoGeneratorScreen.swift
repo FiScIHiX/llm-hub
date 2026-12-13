@@ -127,6 +127,7 @@ struct VideoGeneratorScreen: View {
             .environmentObject(settings)
         }
         .onChange(of: selectedImageItem) { _, item in
+            ApolloKeyWindow.restore()
             guard let item else { inputImage = nil; return }
             Task {
                 if let data = try? await item.loadTransferable(type: Data.self),
@@ -355,6 +356,7 @@ struct VideoGeneratorScreen: View {
                 .accessibilityIdentifier("video_prompt")
                 .screenshotAutocorrectionDisabled()
                 .focused($promptFocused)
+                .apolloFocusOnTap($promptFocused)
                 .frame(minHeight: 100)
                 .scrollContentBackground(.hidden)
                 .background(Color.white.opacity(0.02))
