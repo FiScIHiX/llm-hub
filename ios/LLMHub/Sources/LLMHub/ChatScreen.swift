@@ -1931,6 +1931,9 @@ class ChatViewModel: ObservableObject {
         let isPhi4    = modelName.contains("phi-4") || modelName.contains("phi 4") || modelName.contains("phi4")
         let isChatML  = modelName.contains("lfm") || modelName.contains("liquid")
 
+        if Qwen4Format.isQwen4Name(modelName) {
+            return Qwen4Format.stopSequences
+        }
         if isGemma {
             return []
         } else if isLlama3 {
@@ -2209,6 +2212,30 @@ class ChatViewModel: ObservableObject {
                 harmonyParts.append("<|start|>assistant<|channel|>analysis<|message|><|end|><|start|>assistant<|channel|>final<|message|>")
             }
             parts.append(contentsOf: harmonyParts)
+            return parts.joined()
+        }
+
+        // Qwen4: ChatML with the reasoning effort as the first system message ("off" when thinking is off).
+        if Qwen4Format.isQwen4Name(modelName) {
+            let thinking = modelSupportsThinking && enableThinking
+            var qwenParts = [Qwen4Format.effortHeader(thinkingEnabled: thinking)]
+            if let rag = ragPrefix?.trimmingCharacters(in: .whitespacesAndNewlines), !rag.isEmpty {
+                qwenParts.append(Qwen4Format.system(rag))
+            }
+            for msg in history {
+                let rawContent = msg.content.trimmingCharacters(in: .whitespacesAndNewlines)
+                if msg.isFromUser {
+                    guard !rawContent.isEmpty else { continue }
+                    qwenParts.append(Qwen4Format.user(rawContent))
+                } else {
+                    let answer = getDisplayContentWithoutThinking(rawContent)
+                    guard !answer.isEmpty else { continue }
+                    qwenParts.append(Qwen4Format.assistant(answer))
+                }
+            }
+            qwenParts.append(Qwen4Format.user(currentUserPrompt))
+            qwenParts.append(Qwen4Format.generationPrompt(thinkingEnabled: thinking))
+            parts.append(contentsOf: qwenParts)
             return parts.joined()
         }
 

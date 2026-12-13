@@ -1053,6 +1053,7 @@ class LLMBackend: ObservableObject {
         let isGemma4ThinkingModel = loadedModel?.modelFormat == .gguf && modelSupportsThinking
             && Self.isGemma4ThinkingGgufName(loadedModelName)
         let isInklingModel = loadedModel?.modelFormat == .gguf && InklingFormat.isInklingName(loadedModelName)
+        let isQwen4Model = loadedModel?.modelFormat == .gguf && Qwen4Format.isQwen4Name(loadedModelName)
         let useMuseGlimmerThinking = modelSupportsThinking && enableThinking
         let rawPrompt: String
         if isHarmonyModel && !prompt.hasPrefix("__RAW_PROMPT__") {
@@ -1149,6 +1150,13 @@ class LLMBackend: ObservableObject {
                 usePrompt = Self.buildGemma4Prompt(
                     prompt: strippedPrompt, systemPrompt: effectiveSystemPrompt, thinkingEnabled: enableThinking
                 )
+            } else if isQwen4Model {
+                usePrompt = strippedPrompt.contains("<|im_start|>")
+                    ? strippedPrompt
+                    : Qwen4Format.buildPrompt(
+                        prompt: strippedPrompt, systemPrompt: effectiveSystemPrompt,
+                        thinkingEnabled: modelSupportsThinking && enableThinking
+                    )
             } else if isInklingModel {
                 usePrompt = strippedPrompt.contains(InklingFormat.user)
                     ? InklingFormat.applyingEffort(strippedPrompt, thinkingEnabled: modelSupportsThinking && enableThinking)
@@ -1164,7 +1172,7 @@ class LLMBackend: ObservableObject {
         // DirectLlamaCppBackend feeds text verbatim, so non-raw prompts that no
         // family-specific branch above formatted still need the GGUF's chat template.
         // Without it the model treats the prompt as a document and just continues it.
-        let handledByFamilyTemplate = isLfmModel || isLfm3Model || isPhi4MiniModel || isHarmonyModel || isMuseGlimmerModel || isGranite42Model || isGemma4ThinkingModel || isInklingModel
+        let handledByFamilyTemplate = isLfmModel || isLfm3Model || isPhi4MiniModel || isHarmonyModel || isMuseGlimmerModel || isGranite42Model || isGemma4ThinkingModel || isInklingModel || isQwen4Model
         if let model = loadedModel, model.modelFormat == .gguf,
            !prompt.hasPrefix("__RAW_PROMPT__"), !handledByFamilyTemplate,
            let templated = await DirectLlamaCppBackend.shared.applyChatTemplate(
@@ -1301,7 +1309,7 @@ class LLMBackend: ObservableObject {
 /// Effort values other than Inkling's are codes 1...4 (low, medium, high, xhigh).
 enum ThinkingLevels {
     struct Level { let labelKey: String; let effort: Double }
-    enum Family: String { case inkling, muse, gptOss = "gpt_oss", granite }
+    enum Family: String { case inkling, muse, gptOss = "gpt_oss", granite, qwen4 }
 
     static let low = 1.0, medium = 2.0, high = 3.0, xhigh = 4.0
 
@@ -1311,6 +1319,7 @@ enum ThinkingLevels {
         if lower.contains("muse glimmer") || lower.contains("muse-glimmer") { return .muse }
         if lower.contains("gpt-oss") || lower.contains("gpt_oss") { return .gptOss }
         if lower.contains("granite 4.2") || lower.contains("granite-4.2") { return .granite }
+        if Qwen4Format.isQwen4Name(lower) { return .qwen4 }
         return nil
     }
 
@@ -1329,13 +1338,16 @@ enum ThinkingLevels {
                     Level(labelKey: "thinking_level_high", effort: high)]
         case .granite:
             return [none, Level(labelKey: "thinking_level_low", effort: low), Level(labelKey: "thinking_level_high", effort: high)]
+        case .qwen4:
+            return [none, Level(labelKey: "thinking_level_low", effort: low), Level(labelKey: "thinking_level_high", effort: high),
+                    Level(labelKey: "thinking_level_max", effort: xhigh)]
         }
     }
 
     static func defaultEffort(_ family: Family) -> Double {
         switch family {
         case .inkling: return 0.7
-        case .muse, .granite: return high
+        case .muse, .granite, .qwen4: return high
         case .gptOss: return medium
         }
     }
@@ -1386,6 +1398,36 @@ enum ThinkingLevels {
     static func harmonyDeveloper(_ instructions: String) -> String {
         "<|start|>developer<|message|># Instructions\n\n\(instructions)<|end|>"
     }
+}
+
+/// Qwen4 (qwen4exp): ChatML with a system line for the reasoning effort ("off" turns thinking off; the generation
+/// prompt then closes the think block), as the model's chat template writes it with preserve_thinking off for
+/// earlier turns.
+enum Qwen4Format {
+    nonisolated static func isQwen4Name(_ name: String?) -> Bool {
+        guard let lower = name?.lowercased() else { return false }
+        return (lower.contains("qwen4") || lower.contains("qwen 4")) && !lower.contains("vision projector")
+    }
+
+    static func effortHeader(thinkingEnabled: Bool) -> String {
+        let effort = thinkingEnabled ? ThinkingLevels.word(ThinkingLevels.savedEffort(.qwen4)) : "off"
+        return "<|im_start|>system\nReasoning effort is set to \(effort).<|im_end|>\n"
+    }
+
+    static func system(_ text: String) -> String { "<|im_start|>system\n\(text)<|im_end|>\n" }
+    static func user(_ text: String) -> String { "<|im_start|>user\n\(text)<|im_end|>\n" }
+    static func assistant(_ answer: String) -> String { "<|im_start|>assistant\n<think></think>\(answer)<|im_end|>\n" }
+    static func generationPrompt(thinkingEnabled: Bool) -> String {
+        thinkingEnabled ? "<|im_start|>assistant\n<think>" : "<|im_start|>assistant\n<think></think>"
+    }
+
+    static func buildPrompt(prompt: String, systemPrompt: String?, thinkingEnabled: Bool) -> String {
+        var text = effortHeader(thinkingEnabled: thinkingEnabled)
+        if let sys = systemPrompt?.trimmingCharacters(in: .whitespacesAndNewlines), !sys.isEmpty { text += system(sys) }
+        return text + user(prompt) + generationPrompt(thinkingEnabled: thinkingEnabled)
+    }
+
+    static let stopSequences = ["<|im_end|>", "<|im_start|>user", "<|im_start|>system"]
 }
 
 enum InklingFormat {

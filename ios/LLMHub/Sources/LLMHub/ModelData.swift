@@ -4107,6 +4107,133 @@ public static let models: [AIModel] = [
         additionalFiles: []
     ),
     
+    // MARK: - Qwen4 35B-A3B (Qwen; 35B MoE, 3B active, plus a 20B n-gram embedding table), unsloth GGUFs in 2 shards
+    // The second shard is the n-gram (engram) table; flash streaming reads its rows from storage.
+    AIModel(
+        name: "Qwen4 35B-A3B (UD-IQ1_S, GGUF)",
+        description: "Qwen's Qwen4 35B-A3B UD-IQ1_S GGUF: a mixture-of-experts model (3B active) with linear and sparse attention that thinks before answering. Runs with flash streaming, which reads experts and the n-gram table from storage, so it needs free storage rather than RAM. Supports text and vision: download the Vision Projector (mmproj) to enable image input. 2 files, ~21.27 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ1_S/Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 21272334624,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsThinking: true,
+        supportsGpu: true,
+        supportsMtp: false,
+        requirements: ModelRequirements(minRamGB: 8, recommendedRamGB: 12),
+        contextWindowSize: 32768,
+        modelFormat: .gguf,
+        additionalFiles: [
+            "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ1_S/Qwen4-35B-A3B-UD-IQ1_S-00002-of-00002.gguf?download=true"
+        ]
+    ),
+    AIModel(
+        name: "Qwen4 35B-A3B (UD-IQ1_M, GGUF)",
+        description: "Qwen's Qwen4 35B-A3B UD-IQ1_M GGUF: a mixture-of-experts model (3B active) with linear and sparse attention that thinks before answering. Runs with flash streaming, which reads experts and the n-gram table from storage, so it needs free storage rather than RAM. Supports text and vision: download the Vision Projector (mmproj) to enable image input. 2 files, ~22.35 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ1_M/Qwen4-35B-A3B-UD-IQ1_M-00001-of-00002.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 22346076448,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsThinking: true,
+        supportsGpu: true,
+        supportsMtp: false,
+        requirements: ModelRequirements(minRamGB: 8, recommendedRamGB: 12),
+        contextWindowSize: 32768,
+        modelFormat: .gguf,
+        additionalFiles: [
+            "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ1_M/Qwen4-35B-A3B-UD-IQ1_M-00002-of-00002.gguf?download=true"
+        ]
+    ),
+    AIModel(
+        name: "Qwen4 35B-A3B (UD-IQ2_XXS, GGUF)",
+        description: "Qwen's Qwen4 35B-A3B UD-IQ2_XXS GGUF: a mixture-of-experts model (3B active) with linear and sparse attention that thinks before answering. Runs with flash streaming, which reads experts and the n-gram table from storage, so it needs free storage rather than RAM. Supports text and vision: download the Vision Projector (mmproj) to enable image input. 2 files, ~23.40 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 23396782368,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsThinking: true,
+        supportsGpu: true,
+        supportsMtp: false,
+        requirements: ModelRequirements(minRamGB: 8, recommendedRamGB: 12),
+        contextWindowSize: 32768,
+        modelFormat: .gguf,
+        additionalFiles: [
+            "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf?download=true"
+        ]
+    ),
+    AIModel(
+        name: "Qwen4 35B-A3B (UD-IQ2_M, GGUF)",
+        description: "Qwen's Qwen4 35B-A3B UD-IQ2_M GGUF: a mixture-of-experts model (3B active) with linear and sparse attention that thinks before answering. Runs with flash streaming, which reads experts and the n-gram table from storage, so it needs free storage rather than RAM. Supports text and vision: download the Vision Projector (mmproj) to enable image input. 2 files, ~26.61 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 26612994336,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsThinking: true,
+        supportsGpu: true,
+        supportsMtp: false,
+        requirements: ModelRequirements(minRamGB: 8, recommendedRamGB: 12),
+        contextWindowSize: 32768,
+        modelFormat: .gguf,
+        additionalFiles: [
+            "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf?download=true"
+        ]
+    ),
+    AIModel(
+        name: "Qwen4 35B-A3B (UD-Q2_K_XL, GGUF)",
+        description: "Qwen's Qwen4 35B-A3B UD-Q2_K_XL GGUF: a mixture-of-experts model (3B active) with linear and sparse attention that thinks before answering. Runs with flash streaming, which reads experts and the n-gram table from storage, so it needs free storage rather than RAM. Supports text and vision: download the Vision Projector (mmproj) to enable image input. 2 files, ~27.68 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 27681796384,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsThinking: true,
+        supportsGpu: true,
+        supportsMtp: false,
+        requirements: ModelRequirements(minRamGB: 8, recommendedRamGB: 12),
+        contextWindowSize: 32768,
+        modelFormat: .gguf,
+        additionalFiles: [
+            "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf?download=true"
+        ]
+    ),
+    AIModel(
+        name: "Qwen4 35B-A3B (Vision Projector, BF16)",
+        description: "Vision Projector (mmproj) required to enable image input for Qwen4 35B-A3B GGUF models. BF16 variant. ~0.90 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/mmproj-BF16.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 902822144,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsGpu: true,
+        requirements: ModelRequirements(minRamGB: 2, recommendedRamGB: 3),
+        contextWindowSize: 0,
+        modelFormat: .gguf,
+        additionalFiles: []
+    ),
+    AIModel(
+        name: "Qwen4 35B-A3B (Vision Projector, F16)",
+        description: "Vision Projector (mmproj) required to enable image input for Qwen4 35B-A3B GGUF models. F16 variant. ~0.90 GB download.",
+        url: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/mmproj-F16.gguf?download=true",
+        category: .multimodal,
+        sizeBytes: 899283200,
+        source: "Qwen via unsloth",
+        supportsVision: true,
+        supportsAudio: false,
+        supportsGpu: true,
+        requirements: ModelRequirements(minRamGB: 2, recommendedRamGB: 3),
+        contextWindowSize: 0,
+        modelFormat: .gguf,
+        additionalFiles: []
+    ),
     // MARK: - Inkling 2 Mini (Thinking Machines; 26.2B MoE, 3.4B active), unsloth's mainline-layout GGUFs (Mainline_Support)
     AIModel(
         name: "Inkling 2 Mini (UD-IQ1_S, GGUF)",
