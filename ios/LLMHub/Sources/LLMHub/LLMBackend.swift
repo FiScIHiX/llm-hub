@@ -1054,6 +1054,7 @@ class LLMBackend: ObservableObject {
             && Self.isGemma4ThinkingGgufName(loadedModelName)
         let isInklingModel = loadedModel?.modelFormat == .gguf && InklingFormat.isInklingName(loadedModelName)
         let isQwen4Model = loadedModel?.modelFormat == .gguf && Qwen4Format.isQwen4Name(loadedModelName)
+        let isQwen3Model = loadedModel?.modelFormat == .gguf && Qwen3Format.isQwen3Name(loadedModelName)
         let useMuseGlimmerThinking = modelSupportsThinking && enableThinking
         let rawPrompt: String
         if isHarmonyModel && !prompt.hasPrefix("__RAW_PROMPT__") {
@@ -1150,6 +1151,13 @@ class LLMBackend: ObservableObject {
                 usePrompt = Self.buildGemma4Prompt(
                     prompt: strippedPrompt, systemPrompt: effectiveSystemPrompt, thinkingEnabled: enableThinking
                 )
+            } else if isQwen3Model {
+                usePrompt = strippedPrompt.contains("<|im_start|>")
+                    ? strippedPrompt
+                    : Qwen3Format.buildPrompt(
+                        prompt: strippedPrompt, systemPrompt: effectiveSystemPrompt, modelName: loadedModelName,
+                        thinkingEnabled: modelSupportsThinking && enableThinking
+                    )
             } else if isQwen4Model {
                 usePrompt = strippedPrompt.contains("<|im_start|>")
                     ? strippedPrompt
@@ -1172,7 +1180,7 @@ class LLMBackend: ObservableObject {
         // DirectLlamaCppBackend feeds text verbatim, so non-raw prompts that no
         // family-specific branch above formatted still need the GGUF's chat template.
         // Without it the model treats the prompt as a document and just continues it.
-        let handledByFamilyTemplate = isLfmModel || isLfm3Model || isPhi4MiniModel || isHarmonyModel || isMuseGlimmerModel || isGranite42Model || isGemma4ThinkingModel || isInklingModel || isQwen4Model
+        let handledByFamilyTemplate = isLfmModel || isLfm3Model || isPhi4MiniModel || isHarmonyModel || isMuseGlimmerModel || isGranite42Model || isGemma4ThinkingModel || isInklingModel || isQwen4Model || isQwen3Model
         if let model = loadedModel, model.modelFormat == .gguf,
            !prompt.hasPrefix("__RAW_PROMPT__"), !handledByFamilyTemplate,
            let templated = await DirectLlamaCppBackend.shared.applyChatTemplate(
@@ -1309,7 +1317,7 @@ class LLMBackend: ObservableObject {
 /// Effort values other than Inkling's are codes 1...4 (low, medium, high, xhigh).
 enum ThinkingLevels {
     struct Level { let labelKey: String; let effort: Double }
-    enum Family: String { case inkling, muse, gptOss = "gpt_oss", granite, qwen4 }
+    enum Family: String { case inkling, muse, gptOss = "gpt_oss", granite, qwen4, qwen38 = "qwen3_8" }
 
     static let low = 1.0, medium = 2.0, high = 3.0, xhigh = 4.0
 
@@ -1320,6 +1328,7 @@ enum ThinkingLevels {
         if lower.contains("gpt-oss") || lower.contains("gpt_oss") { return .gptOss }
         if lower.contains("granite 4.2") || lower.contains("granite-4.2") { return .granite }
         if Qwen4Format.isQwen4Name(lower) { return .qwen4 }
+        if Qwen3Format.isQwen38Name(lower) { return .qwen38 }
         return nil
     }
 
@@ -1341,6 +1350,9 @@ enum ThinkingLevels {
         case .qwen4:
             return [none, Level(labelKey: "thinking_level_low", effort: low), Level(labelKey: "thinking_level_high", effort: high),
                     Level(labelKey: "thinking_level_max", effort: xhigh)]
+        case .qwen38:
+            return [none, Level(labelKey: "thinking_level_low", effort: low), Level(labelKey: "thinking_level_medium", effort: medium),
+                    Level(labelKey: "thinking_level_max", effort: xhigh)]
         }
     }
 
@@ -1348,6 +1360,7 @@ enum ThinkingLevels {
         switch family {
         case .inkling: return 0.7
         case .muse, .granite, .qwen4: return high
+        case .qwen38: return medium
         case .gptOss: return medium
         }
     }
@@ -1425,6 +1438,55 @@ enum Qwen4Format {
         var text = effortHeader(thinkingEnabled: thinkingEnabled)
         if let sys = systemPrompt?.trimmingCharacters(in: .whitespacesAndNewlines), !sys.isEmpty { text += system(sys) }
         return text + user(prompt) + generationPrompt(thinkingEnabled: thinkingEnabled)
+    }
+
+    static let stopSequences = ["<|im_end|>", "<|im_start|>user", "<|im_start|>system"]
+}
+
+/// Qwen3.5 and Qwen3.8 (qwen35): ChatML whose generation prompt opens the think block, or writes it empty when
+/// thinking is off, as their chat templates do. Qwen3.8 also puts its reasoning effort instruction at the start of
+/// the system message (none at medium). Earlier answers go in without their thinking.
+enum Qwen3Format {
+    nonisolated static func isQwen3Name(_ name: String?) -> Bool {
+        guard let lower = name?.lowercased(), !lower.contains("vision projector") else { return false }
+        return lower.contains("qwen3.5") || lower.contains("qwen3.8")
+    }
+
+    nonisolated static func isQwen38Name(_ name: String?) -> Bool {
+        guard let lower = name?.lowercased() else { return false }
+        return lower.contains("qwen3.8") && !lower.contains("vision projector")
+    }
+
+    static func reasoningInstructions(isQwen38: Bool, thinkingEnabled: Bool) -> String? {
+        guard isQwen38, thinkingEnabled else { return nil }
+        let effort = ThinkingLevels.savedEffort(.qwen38)
+        if effort <= ThinkingLevels.low {
+            return "Reasoning effort is set to low. Keep your thinking brief and focused, moving directly to the conclusion without unnecessary elaboration."
+        }
+        if effort <= ThinkingLevels.medium { return nil }
+        return "Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer."
+    }
+
+    static func systemBlock(_ systemPrompt: String?, isQwen38: Bool, thinkingEnabled: Bool) -> String {
+        let sys = systemPrompt?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        let instructions = reasoningInstructions(isQwen38: isQwen38, thinkingEnabled: thinkingEnabled)
+        switch (instructions, sys.isEmpty) {
+        case (let i?, false): return "<|im_start|>system\n\(i)\n\n\(sys)<|im_end|>\n"
+        case (let i?, true): return "<|im_start|>system\n\(i)<|im_end|>\n"
+        case (nil, false): return "<|im_start|>system\n\(sys)<|im_end|>\n"
+        case (nil, true): return ""
+        }
+    }
+
+    static func user(_ text: String) -> String { "<|im_start|>user\n\(text)<|im_end|>\n" }
+    static func assistant(_ answer: String) -> String { "<|im_start|>assistant\n\(answer)<|im_end|>\n" }
+    static func generationPrompt(thinkingEnabled: Bool) -> String {
+        thinkingEnabled ? "<|im_start|>assistant\n<think>\n" : "<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    }
+
+    static func buildPrompt(prompt: String, systemPrompt: String?, modelName: String, thinkingEnabled: Bool) -> String {
+        systemBlock(systemPrompt, isQwen38: isQwen38Name(modelName), thinkingEnabled: thinkingEnabled)
+            + user(prompt) + generationPrompt(thinkingEnabled: thinkingEnabled)
     }
 
     static let stopSequences = ["<|im_end|>", "<|im_start|>user", "<|im_start|>system"]

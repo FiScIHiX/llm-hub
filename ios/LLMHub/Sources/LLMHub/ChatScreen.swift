@@ -1934,6 +1934,9 @@ class ChatViewModel: ObservableObject {
         if Qwen4Format.isQwen4Name(modelName) {
             return Qwen4Format.stopSequences
         }
+        if Qwen3Format.isQwen3Name(modelName) {
+            return Qwen3Format.stopSequences
+        }
         if isGemma {
             return []
         } else if isLlama3 {
@@ -2235,6 +2238,27 @@ class ChatViewModel: ObservableObject {
             }
             qwenParts.append(Qwen4Format.user(currentUserPrompt))
             qwenParts.append(Qwen4Format.generationPrompt(thinkingEnabled: thinking))
+            parts.append(contentsOf: qwenParts)
+            return parts.joined()
+        }
+
+        // Qwen3.5 / Qwen3.8: ChatML; the generation prompt opens the think block or writes it empty.
+        if Qwen3Format.isQwen3Name(modelName) {
+            let thinking = modelSupportsThinking && enableThinking
+            var qwenParts = [Qwen3Format.systemBlock(ragPrefix, isQwen38: Qwen3Format.isQwen38Name(modelName), thinkingEnabled: thinking)]
+            for msg in history {
+                let rawContent = msg.content.trimmingCharacters(in: .whitespacesAndNewlines)
+                if msg.isFromUser {
+                    guard !rawContent.isEmpty else { continue }
+                    qwenParts.append(Qwen3Format.user(rawContent))
+                } else {
+                    let answer = getDisplayContentWithoutThinking(rawContent)
+                    guard !answer.isEmpty else { continue }
+                    qwenParts.append(Qwen3Format.assistant(answer))
+                }
+            }
+            qwenParts.append(Qwen3Format.user(currentUserPrompt))
+            qwenParts.append(Qwen3Format.generationPrompt(thinkingEnabled: thinking))
             parts.append(contentsOf: qwenParts)
             return parts.joined()
         }
